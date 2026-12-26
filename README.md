@@ -23,8 +23,6 @@ Asistent local pentru pregătirea rapidă a biletelor **gratuite pentru elevi (c
 
 ## Compatibilitate browsere
 
-> **Nu funcționează doar în Brave.**
-
 Extensia este construită pe standardul **Chromium Manifest V3** (`chrome.*` API standard), fără funcții proprietare Brave.
 
 | Browser | Compatibilitate | Pagina de extensii |
@@ -60,8 +58,6 @@ Extensia este construită pe standardul **Chromium Manifest V3** (`chrome.*` API
    ```
    *(Poți adăuga/edita pasageri și direct din interfața web după pornire.)*
 3. *(Opțional)* Dacă vrei completare automată la autentificarea CFR (o singură încercare când sesiunea expiră), copiază `login.example.txt` în **`login.txt`** și completează emailul și parola contului tău CFR.
-
-> **IMPORTANT:** Fișierele `cfr.txt`, `login.txt`, `regio.txt`, `transferoviar.txt` și folderul `data/` sunt strict locale și ignorate de `.gitignore`. **Nu le urca niciodată pe GitHub!**
 
 ### Pasul 2 — Încarcă extensia în browser
 1. Deschide pagina de extensii a browserului tău (`brave://extensions`, `chrome://extensions` sau `edge://extensions`).
