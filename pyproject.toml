@@ -1,0 +1,23 @@
+[project]
+name = "bilete-cfr-elevi"
+version = "1.0.0"
+description = "Asistent local pentru pregatirea biletelor gratuite CFR Calatori (elevi, clasa a 2-a) in Brave."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "httpx>=0.27",
+    "quickjs>=1.19",
+    "beautifulsoup4>=4.12",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

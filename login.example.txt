@@ -1,0 +1,3 @@
+# Exemplu fisier login.txt — redenumeste in login.txt daca vrei autentificare CFR optionala (nu urca login.txt pe GitHub!)
+login https://bilete.cfrcalatori.ro/: exemplu@gmail.com
+password: parola_ta_cfr

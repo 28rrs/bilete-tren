@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistent bilete CFR elevi</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="head">
+      <div class="mark" aria-hidden="true">CFR</div>
+      <div>
+        <h1>Bilete CFR Elevi</h1>
+        <p>Extensie locală pentru Brave</p>
+      </div>
+    </header>
+
+    <section id="statusBox" class="status status-loading" aria-live="polite">
+      <span class="dot" aria-hidden="true"></span>
+      <div>
+        <strong id="statusTitle">Se verifică starea...</strong>
+        <p id="statusText"></p>
+      </div>
+    </section>
+
+    <section id="pairBox" class="card" hidden>
+      <h2>Conectează extensia</h2>
+      <p class="muted">Deschide aplicația locală, copiază codul afișat la „Extensia Brave” și lipește-l aici.</p>
+      <form id="pairForm" novalidate>
+        <label for="pairCode">Cod de conectare</label>
+        <input id="pairCode" name="code" type="text" inputmode="text" maxlength="14" placeholder="XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" required>
+        <button id="pairBtn" type="submit" class="primary">Conectează</button>
+      </form>
+      <p id="pairMsg" class="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="activeBox" class="card active-card" hidden>
+      <div class="active-head">
+        <h2>Comandă activă</h2>
+        <span id="activePill" class="pill">În lucru</span>
+      </div>
+      <p id="activeTitle" class="active-title"></p>
+      <p id="activeText" class="muted"></p>
+    </section>
+
+    <section class="card note">
+      <p>Extensia verifică strict prețul <strong>0 Lei</strong> și <strong>nu apasă niciodată butonul final</strong>. Tu confirmi emiterea în site.</p>
+    </section>
+
+    <footer class="foot">
+      <button id="openAppBtn" type="button" class="primary foot-main">Deschide aplicația</button>
+      <button id="refreshBtn" type="button" class="secondary">Reîncarcă</button>
+      <button id="unpairBtn" type="button" class="danger" hidden>Deconectează</button>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

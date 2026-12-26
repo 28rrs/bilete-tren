@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==9.2.0
+httpx==0.29.0
+quickjs==1.19.4
+beautifulsoup4==4.15.0

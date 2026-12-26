@@ -1,0 +1,6886 @@
+[
+{
+"name": "Adjud",
+"important": true
+},
+{
+"name": "Aeroport Henri Coandă",
+"important": true
+},
+{
+"name": "Aghireș",
+"important": true
+},
+{
+"name": "Aiud",
+"important": true
+},
+{
+"name": "Alba Iulia",
+"important": true
+},
+{
+"name": "Aleșd",
+"important": true
+},
+{
+"name": "Alexandria",
+"important": true
+},
+{
+"name": "Anina",
+"important": true
+},
+{
+"name": "Apahida",
+"important": true
+},
+{
+"name": "Arad",
+"important": true
+},
+{
+"name": "Arad (toate stațiile)",
+"important": true
+},
+{
+"name": "Avrig",
+"important": true
+},
+{
+"name": "Azuga",
+"important": true
+},
+{
+"name": "Babadag",
+"important": true
+},
+{
+"name": "Bacău",
+"important": true
+},
+{
+"name": "Baia Mare",
+"important": true
+},
+{
+"name": "Balș",
+"important": true
+},
+{
+"name": "Barboși",
+"important": true
+},
+{
+"name": "Basarabi",
+"important": true
+},
+{
+"name": "Băbeni",
+"important": true
+},
+{
+"name": "Băile Herculane",
+"important": true
+},
+{
+"name": "Băile Ocna Sibiului hc",
+"important": true
+},
+{
+"name": "Băile Tușnad Hm",
+"important": true
+},
+{
+"name": "Băilești",
+"important": true
+},
+{
+"name": "Bârlad",
+"important": true
+},
+{
+"name": "Beclean pe Someș",
+"important": true
+},
+{
+"name": "Bicaz",
+"important": true
+},
+{
+"name": "Bistrița Nord",
+"important": true
+},
+{
+"name": "Blaj",
+"important": true
+},
+{
+"name": "Botoșani",
+"important": true
+},
+{
+"name": "Brad",
+"important": true
+},
+{
+"name": "Brașov",
+"important": true
+},
+{
+"name": "Brăila",
+"important": true
+},
+{
+"name": "Breaza hc",
+"important": true
+},
+{
+"name": "Bucecea",
+"important": true
+},
+{
+"name": "București (toate stațiile)",
+"important": true
+},
+{
+"name": "București Nord",
+"important": true
+},
+{
+"name": "București Obor",
+"important": true
+},
+{
+"name": "Buftea",
+"important": true
+},
+{
+"name": "Buhăiești",
+"important": true
+},
+{
+"name": "Buhuși",
+"important": true
+},
+{
+"name": "Bumbești-Jiu (toate stațiile)",
+"important": true
+},
+{
+"name": "Bușteni",
+"important": true
+},
+{
+"name": "Buzău",
+"important": true
+},
+{
+"name": "Buziaș",
+"important": true
+},
+{
+"name": "Calafat",
+"important": true
+},
+{
+"name": "Caracal",
+"important": true
+},
+{
+"name": "Caransebeș",
+"important": true
+},
+{
+"name": "Carei",
+"important": true
+},
+{
+"name": "Călan",
+"important": true
+},
+{
+"name": "Călărași Sud",
+"important": true
+},
+{
+"name": "Călimănești",
+"important": true
+},
+{
+"name": "Cărbunești",
+"important": true
+},
+{
+"name": "Căzănești",
+"important": true
+},
+{
+"name": "Câmpia Turzii",
+"important": true
+},
+{
+"name": "Câmpina",
+"important": true
+},
+{
+"name": "Câmpulung",
+"important": true
+},
+{
+"name": "Câmpulung Moldovenesc",
+"important": true
+},
+{
+"name": "Cernavodă Pod",
+"important": true
+},
+{
+"name": "Chișineu Criș",
+"important": true
+},
+{
+"name": "Chitila",
+"important": true
+},
+{
+"name": "Ciulnița",
+"important": true
+},
+{
+"name": "Cluj Napoca",
+"important": true
+},
+{
+"name": "Codlea",
+"important": true
+},
+{
+"name": "Comarnic",
+"important": true
+},
+{
+"name": "Comănești",
+"important": true
+},
+{
+"name": "Constanța",
+"important": true
+},
+{
+"name": "Copșa Mica",
+"important": true
+},
+{
+"name": "Corabia",
+"important": true
+},
+{
+"name": "Costești",
+"important": true
+},
+{
+"name": "Costinești Tabără hc",
+"important": true
+},
+{
+"name": "Craiova",
+"important": true
+},
+{
+"name": "Cristur",
+"important": true
+},
+{
+"name": "Cristuru Secuiesc (toate stațiile)",
+"important": true
+},
+{
+"name": "Curtea de Argeș",
+"important": true
+},
+{
+"name": "Curtici",
+"important": true
+},
+{
+"name": "Dărmănești (toate stațiile)",
+"important": true
+},
+{
+"name": "Deda",
+"important": true
+},
+{
+"name": "Dej Călători",
+"important": true
+},
+{
+"name": "Deta",
+"important": true
+},
+{
+"name": "Deva",
+"important": true
+},
+{
+"name": "Dolhasca",
+"important": true
+},
+{
+"name": "Drăgănești Olt",
+"important": true
+},
+{
+"name": "Drăgășani",
+"important": true
+},
+{
+"name": "Drobeta Turnu Severin",
+"important": true
+},
+{
+"name": "Dumbrăveni",
+"important": true
+},
+{
+"name": "Eforie Nord",
+"important": true
+},
+{
+"name": "Eforie Sud Hm",
+"important": true
+},
+{
+"name": "Episcopia Bihor",
+"important": true
+},
+{
+"name": "Făgăraș",
+"important": true
+},
+{
+"name": "Făget",
+"important": true
+},
+{
+"name": "Făurei",
+"important": true
+},
+{
+"name": "Fetești",
+"important": true
+},
+{
+"name": "Fierbinți",
+"important": true
+},
+{
+"name": "Filiași",
+"important": true
+},
+{
+"name": "Florești Prahova",
+"important": true
+},
+{
+"name": "Focșani",
+"important": true
+},
+{
+"name": "Frasin",
+"important": true
+},
+{
+"name": "Fundulea",
+"important": true
+},
+{
+"name": "Gaești",
+"important": true
+},
+{
+"name": "Galați",
+"important": true
+},
+{
+"name": "General Nicolae Dăscălescu",
+"important": true
+},
+{
+"name": "Geoagiu hc",
+"important": true
+},
+{
+"name": "Gheorgheni",
+"important": true
+},
+{
+"name": "Ghergani",
+"important": true
+},
+{
+"name": "Gherla",
+"important": true
+},
+{
+"name": "Ghimbav",
+"important": true
+},
+{
+"name": "Ghimeș",
+"important": true
+},
+{
+"name": "Giurgiu",
+"important": true
+},
+{
+"name": "Giurgiu (toate stațiile)",
+"important": true
+},
+{
+"name": "Giurgiu Nord",
+"important": true
+},
+{
+"name": "Golești",
+"important": true
+},
+{
+"name": "Gura Humorului Oraș",
+"important": true
+},
+{
+"name": "Gurahonț",
+"important": true
+},
+{
+"name": "Huedin",
+"important": true
+},
+{
+"name": "Ianca",
+"important": true
+},
+{
+"name": "Iași",
+"important": true
+},
+{
+"name": "Iernut",
+"important": true
+},
+{
+"name": "Ilva Mică",
+"important": true
+},
+{
+"name": "Ion C. Brătianu",
+"important": true
+},
+{
+"name": "Iza Hm",
+"important": true
+},
+{
+"name": "Izvoru Mureșului",
+"important": true
+},
+{
+"name": "Izvoru Oltului",
+"important": true
+},
+{
+"name": "Jibou",
+"important": true
+},
+{
+"name": "Lehliu",
+"important": true
+},
+{
+"name": "Liești",
+"important": true
+},
+{
+"name": "Lotru",
+"important": true
+},
+{
+"name": "Luduș",
+"important": true
+},
+{
+"name": "Lugoj",
+"important": true
+},
+{
+"name": "Mangalia",
+"important": true
+},
+{
+"name": "Marghita",
+"important": true
+},
+{
+"name": "Măgura Șimleului hc",
+"important": true
+},
+{
+"name": "Mărășești",
+"important": true
+},
+{
+"name": "Medgidia",
+"important": true
+},
+{
+"name": "Mediaș",
+"important": true
+},
+{
+"name": "Miercurea Ciuc",
+"important": true
+},
+{
+"name": "Miercurea Sibiu",
+"important": true
+},
+{
+"name": "Milișăuți",
+"important": true
+},
+{
+"name": "Mizil",
+"important": true
+},
+{
+"name": "Murfatlar (toate stațiile)",
+"important": true
+},
+{
+"name": "Năsăud",
+"important": true
+},
+{
+"name": "Neptun hc",
+"important": true
+},
+{
+"name": "Nicolina",
+"important": true
+},
+{
+"name": "Ocna Mureș (toate stațiile)",
+"important": true
+},
+{
+"name": "Ocnele Mari (toate stațiile)",
+"important": true
+},
+{
+"name": "Odorhei",
+"important": true
+},
+{
+"name": "Onești",
+"important": true
+},
+{
+"name": "Oradea",
+"important": true
+},
+{
+"name": "Oraștie",
+"important": true
+},
+{
+"name": "Oravița",
+"important": true
+},
+{
+"name": "Orșova",
+"important": true
+},
+{
+"name": "Parcul Krețulescu",
+"important": true
+},
+{
+"name": "Pașcani",
+"important": true
+},
+{
+"name": "Păușa h",
+"important": true
+},
+{
+"name": "Pâncota",
+"important": true
+},
+{
+"name": "Petroșani",
+"important": true
+},
+{
+"name": "Piatra Neamț",
+"important": true
+},
+{
+"name": "Piatra Olt",
+"important": true
+},
+{
+"name": "Pitești",
+"important": true
+},
+{
+"name": "Ploiești (toate stațiile)",
+"important": true
+},
+{
+"name": "Ploiești Sud",
+"important": true
+},
+{
+"name": "Ploiești Vest",
+"important": true
+},
+{
+"name": "Podu Iloaiei",
+"important": true
+},
+{
+"name": "Podu Olt",
+"important": true
+},
+{
+"name": "Poiana Țapului hc",
+"important": true
+},
+{
+"name": "Predeal",
+"important": true
+},
+{
+"name": "Racoș",
+"important": true
+},
+{
+"name": "Radna",
+"important": true
+},
+{
+"name": "Rădăuți",
+"important": true
+},
+{
+"name": "Războieni",
+"important": true
+},
+{
+"name": "Râmnicu Sărat",
+"important": true
+},
+{
+"name": "Râmnicu Vâlcea",
+"important": true
+},
+{
+"name": "Râureni",
+"important": true
+},
+{
+"name": "Recaș",
+"important": true
+},
+{
+"name": "Reghin",
+"important": true
+},
+{
+"name": "Reșița Nord",
+"important": true
+},
+{
+"name": "Reșița Sud",
+"important": true
+},
+{
+"name": "Roman",
+"important": true
+},
+{
+"name": "Roșiori Nord",
+"important": true
+},
+{
+"name": "Rovinari",
+"important": true
+},
+{
+"name": "Roznov",
+"important": true
+},
+{
+"name": "Rupea",
+"important": true
+},
+{
+"name": "Saline hc",
+"important": true
+},
+{
+"name": "Salonta",
+"important": true
+},
+{
+"name": "Salva",
+"important": true
+},
+{
+"name": "Satu Mare",
+"important": true
+},
+{
+"name": "Săcuieni Bihor",
+"important": true
+},
+{
+"name": "Săliște",
+"important": true
+},
+{
+"name": "Săliștea de Sus (toate stațiile)",
+"important": true
+},
+{
+"name": "Sărățel",
+"important": true
+},
+{
+"name": "Sântana",
+"important": true
+},
+{
+"name": "Sebeș Alba",
+"important": true
+},
+{
+"name": "Sebiș",
+"important": true
+},
+{
+"name": "Segarcea Nord hc",
+"important": true
+},
+{
+"name": "Seini",
+"important": true
+},
+{
+"name": "Sfântu Gheorghe",
+"important": true
+},
+{
+"name": "Sibiu",
+"important": true
+},
+{
+"name": "Siculeni",
+"important": true
+},
+{
+"name": "Sighetu Marmației",
+"important": true
+},
+{
+"name": "Sighișoara",
+"important": true
+},
+{
+"name": "Simeria",
+"important": true
+},
+{
+"name": "Sinaia",
+"important": true
+},
+{
+"name": "Slatina",
+"important": true
+},
+{
+"name": "Slobozia Veche",
+"important": true
+},
+{
+"name": "Soloneț hc",
+"important": true
+},
+{
+"name": "Stamora Moravița",
+"important": true
+},
+{
+"name": "Strehaia hc",
+"important": true
+},
+{
+"name": "Subcetate",
+"important": true
+},
+{
+"name": "Suceava",
+"important": true
+},
+{
+"name": "Suceava (toate stațiile)",
+"important": true
+},
+{
+"name": "Șimleu Silvaniei (toate stațiile)",
+"important": true
+},
+{
+"name": "Șuncuiuș",
+"important": true
+},
+{
+"name": "Tălmaciu",
+"important": true
+},
+{
+"name": "Tășnad",
+"important": true
+},
+{
+"name": "Târgoviște",
+"important": true
+},
+{
+"name": "Târgu Frumos",
+"important": true
+},
+{
+"name": "Târgu Jiu",
+"important": true
+},
+{
+"name": "Târgu Mureș",
+"important": true
+},
+{
+"name": "Târgu Neamț",
+"important": true
+},
+{
+"name": "Tecuci",
+"important": true
+},
+{
+"name": "Tecuci (toate stațiile)",
+"important": true
+},
+{
+"name": "Tecuci Nord hc",
+"important": true
+},
+{
+"name": "Teiuș",
+"important": true
+},
+{
+"name": "Timișoara Nord",
+"important": true
+},
+{
+"name": "Titu",
+"important": true
+},
+{
+"name": "Toplița",
+"important": true
+},
+{
+"name": "Tulcea Oraș",
+"important": true
+},
+{
+"name": "Turceni",
+"important": true
+},
+{
+"name": "Țăndărei",
+"important": true
+},
+{
+"name": "Ulmeni Sălaj",
+"important": true
+},
+{
+"name": "Ungheni Mureș (toate stațiile)",
+"important": true
+},
+{
+"name": "Unirea hc",
+"important": true
+},
+{
+"name": "Urziceni",
+"important": true
+},
+{
+"name": "Valea lui Mihai",
+"important": true
+},
+{
+"name": "Valea Sadului",
+"important": true
+},
+{
+"name": "Valea Uzului hc",
+"important": true
+},
+{
+"name": "Vama",
+"important": true
+},
+{
+"name": "Vaslui",
+"important": true
+},
+{
+"name": "Vatra Dornei Băi h",
+"important": true
+},
+{
+"name": "Verești",
+"important": true
+},
+{
+"name": "Vicovu de Jos hc",
+"important": true
+},
+{
+"name": "Videle",
+"important": true
+},
+{
+"name": "Vințu de Jos",
+"important": true
+},
+{
+"name": "Vișeu de Jos",
+"important": true
+},
+{
+"name": "Zalău Nord",
+"important": true
+},
+{
+"name": "Abrami",
+"important": false
+},
+{
+"name": "Abrămuț hc",
+"important": false
+},
+{
+"name": "Acâș",
+"important": false
+},
+{
+"name": "Aciliu hc",
+"important": false
+},
+{
+"name": "Aciuța",
+"important": false
+},
+{
+"name": "Adămuș hc",
+"important": false
+},
+{
+"name": "Adânca Hm",
+"important": false
+},
+{
+"name": "Adjudu Vechi h",
+"important": false
+},
+{
+"name": "Afumați",
+"important": false
+},
+{
+"name": "Agârbiciu hc",
+"important": false
+},
+{
+"name": "Aghireș hc",
+"important": false
+},
+{
+"name": "Agigea Ecluză",
+"important": false
+},
+{
+"name": "Agigea Nord",
+"important": false
+},
+{
+"name": "Albești Târnava",
+"important": false
+},
+{
+"name": "Aleșd hc",
+"important": false
+},
+{
+"name": "Alexandria Nord h",
+"important": false
+},
+{
+"name": "Alexeni",
+"important": false
+},
+{
+"name": "Almaș",
+"important": false
+},
+{
+"name": "Almăj h",
+"important": false
+},
+{
+"name": "Aluniș h",
+"important": false
+},
+{
+"name": "Aluniș Mureș",
+"important": false
+},
+{
+"name": "Aluniș Sălaj hc",
+"important": false
+},
+{
+"name": "Amaradia",
+"important": false
+},
+{
+"name": "Ampoița hc",
+"important": false
+},
+{
+"name": "Andrășești",
+"important": false
+},
+{
+"name": "Andreneasa hc",
+"important": false
+},
+{
+"name": "Andrieșeni hc",
+"important": false
+},
+{
+"name": "Anghelești hc",
+"important": false
+},
+{
+"name": "Angheluș h",
+"important": false
+},
+{
+"name": "Aninoasa Hm",
+"important": false
+},
+{
+"name": "Antestație Bărăbanț",
+"important": false
+},
+{
+"name": "Apa",
+"important": false
+},
+{
+"name": "Apahida h",
+"important": false
+},
+{
+"name": "Apața",
+"important": false
+},
+{
+"name": "Apoldu de Jos hc",
+"important": false
+},
+{
+"name": "Apoldu de Sus",
+"important": false
+},
+{
+"name": "Arad Vest",
+"important": false
+},
+{
+"name": "Aradu Nou",
+"important": false
+},
+{
+"name": "Aranca hc",
+"important": false
+},
+{
+"name": "Arcalia hc",
+"important": false
+},
+{
+"name": "Arcești",
+"important": false
+},
+{
+"name": "Archita Hm",
+"important": false
+},
+{
+"name": "Arcuș h",
+"important": false
+},
+{
+"name": "Argestru",
+"important": false
+},
+{
+"name": "Armășești",
+"important": false
+},
+{
+"name": "Armeniș",
+"important": false
+},
+{
+"name": "Arpaș",
+"important": false
+},
+{
+"name": "Asău",
+"important": false
+},
+{
+"name": "Atârnați",
+"important": false
+},
+{
+"name": "Atelier Zona h",
+"important": false
+},
+{
+"name": "Ațel",
+"important": false
+},
+{
+"name": "Augustin",
+"important": false
+},
+{
+"name": "Aurel Vlaicu Hm",
+"important": false
+},
+{
+"name": "Axente Sever h",
+"important": false
+},
+{
+"name": "Azomureș hc",
+"important": false
+},
+{
+"name": "Baciu h",
+"important": false
+},
+{
+"name": "Baciu Triaj",
+"important": false
+},
+{
+"name": "Bacova hc",
+"important": false
+},
+{
+"name": "Bahnea Hm",
+"important": false
+},
+{
+"name": "Baia de Criș",
+"important": false
+},
+{
+"name": "Baia Dobrogea",
+"important": false
+},
+{
+"name": "Balda H",
+"important": false
+},
+{
+"name": "Baldovinești",
+"important": false
+},
+{
+"name": "Balintești hc",
+"important": false
+},
+{
+"name": "Balinț Hm",
+"important": false
+},
+{
+"name": "Balomiru de Câmp h",
+"important": false
+},
+{
+"name": "Balota",
+"important": false
+},
+{
+"name": "Balota h",
+"important": false
+},
+{
+"name": "Balotești",
+"important": false
+},
+{
+"name": "Balta Sărată",
+"important": false
+},
+{
+"name": "Banca",
+"important": false
+},
+{
+"name": "Banu Mărăcine",
+"important": false
+},
+{
+"name": "Barboși Triaj h",
+"important": false
+},
+{
+"name": "Barcea",
+"important": false
+},
+{
+"name": "Bartolomeu",
+"important": false
+},
+{
+"name": "Baru Mare",
+"important": false
+},
+{
+"name": "Baru Mare hc",
+"important": false
+},
+{
+"name": "Bascov",
+"important": false
+},
+{
+"name": "Bata PO",
+"important": false
+},
+{
+"name": "Batiz hc",
+"important": false
+},
+{
+"name": "Baza I.F.F. h",
+"important": false
+},
+{
+"name": "Băbuțeni",
+"important": false
+},
+{
+"name": "Băcia hc",
+"important": false
+},
+{
+"name": "Băcia Hm",
+"important": false
+},
+{
+"name": "Bădeni hc",
+"important": false
+},
+{
+"name": "Bădila hc",
+"important": false
+},
+{
+"name": "Băești",
+"important": false
+},
+{
+"name": "Băiculești",
+"important": false
+},
+{
+"name": "Băile Calacea",
+"important": false
+},
+{
+"name": "Băile Miercurea hc",
+"important": false
+},
+{
+"name": "Băile Sărata Monteoru hc",
+"important": false
+},
+{
+"name": "Bălani H",
+"important": false
+},
+{
+"name": "Bălăbănești hc",
+"important": false
+},
+{
+"name": "Bălănoaia Hm",
+"important": false
+},
+{
+"name": "Bălăușeri Hm",
+"important": false
+},
+{
+"name": "Băleni",
+"important": false
+},
+{
+"name": "Bălnaca hc",
+"important": false
+},
+{
+"name": "Bălteni",
+"important": false
+},
+{
+"name": "Bălteni Olt Hm",
+"important": false
+},
+{
+"name": "Băneasa Giurgiu",
+"important": false
+},
+{
+"name": "Bănești Hm",
+"important": false
+},
+{
+"name": "Bănești Suceava hc",
+"important": false
+},
+{
+"name": "Bănila Câlnic hc",
+"important": false
+},
+{
+"name": "Bănița",
+"important": false
+},
+{
+"name": "Bărăbanț",
+"important": false
+},
+{
+"name": "Bărăbanț Nord h",
+"important": false
+},
+{
+"name": "Bărăganu",
+"important": false
+},
+{
+"name": "Bărăteaz hc",
+"important": false
+},
+{
+"name": "Bărbătești",
+"important": false
+},
+{
+"name": "Bărbulești hc",
+"important": false
+},
+{
+"name": "Bătuța",
+"important": false
+},
+{
+"name": "Bâlc Hm",
+"important": false
+},
+{
+"name": "Bâlca Hm",
+"important": false
+},
+{
+"name": "Bâldana hc",
+"important": false
+},
+{
+"name": "Bâlteni h",
+"important": false
+},
+{
+"name": "Bârgău h",
+"important": false
+},
+{
+"name": "Bârla pe  Șieu hc",
+"important": false
+},
+{
+"name": "Bârnova",
+"important": false
+},
+{
+"name": "Bârzava",
+"important": false
+},
+{
+"name": "Bârzava Nouă",
+"important": false
+},
+{
+"name": "Bârzești hc",
+"important": false
+},
+{
+"name": "Beclean pe Olt h",
+"important": false
+},
+{
+"name": "Beia",
+"important": false
+},
+{
+"name": "Belcea hc",
+"important": false
+},
+{
+"name": "Belcești",
+"important": false
+},
+{
+"name": "Belinț",
+"important": false
+},
+{
+"name": "Bencei hc",
+"important": false
+},
+{
+"name": "Benesat",
+"important": false
+},
+{
+"name": "Bentu hc",
+"important": false
+},
+{
+"name": "Berca",
+"important": false
+},
+{
+"name": "Berchisești",
+"important": false
+},
+{
+"name": "Beregsău",
+"important": false
+},
+{
+"name": "Beresti Tunel",
+"important": false
+},
+{
+"name": "Berești",
+"important": false
+},
+{
+"name": "Berheci",
+"important": false
+},
+{
+"name": "Bernadea hc",
+"important": false
+},
+{
+"name": "Berzovia",
+"important": false
+},
+{
+"name": "Betești Est h",
+"important": false
+},
+{
+"name": "Betești h",
+"important": false
+},
+{
+"name": "Bețel Hm",
+"important": false
+},
+{
+"name": "Bibești",
+"important": false
+},
+{
+"name": "Bichigiu",
+"important": false
+},
+{
+"name": "Bicsadu Oltului",
+"important": false
+},
+{
+"name": "Biharia",
+"important": false
+},
+{
+"name": "Biled",
+"important": false
+},
+{
+"name": "Birda Hcv",
+"important": false
+},
+{
+"name": "Birtin hc",
+"important": false
+},
+{
+"name": "Biserica Larga Jijia h",
+"important": false
+},
+{
+"name": "Bistrița Bârgăului h",
+"important": false
+},
+{
+"name": "Bistrița Bârgăului HCV",
+"important": false
+},
+{
+"name": "Bistrița Bârgăului Sat hc",
+"important": false
+},
+{
+"name": "Bistrița Fabrici h.",
+"important": false
+},
+{
+"name": "Bistrița h",
+"important": false
+},
+{
+"name": "Bita h",
+"important": false
+},
+{
+"name": "Bivolăria hc",
+"important": false
+},
+{
+"name": "Bizușa hc",
+"important": false
+},
+{
+"name": "Blandiana Hm",
+"important": false
+},
+{
+"name": "Blejoi",
+"important": false
+},
+{
+"name": "Boboc",
+"important": false
+},
+{
+"name": "Bobolia h",
+"important": false
+},
+{
+"name": "Bocicoel hc",
+"important": false
+},
+{
+"name": "Bocicoi",
+"important": false
+},
+{
+"name": "Bocsig",
+"important": false
+},
+{
+"name": "Bocșa Montană hc",
+"important": false
+},
+{
+"name": "Bocșa Română hc",
+"important": false
+},
+{
+"name": "Bocșa Sălaj hc",
+"important": false
+},
+{
+"name": "Bod",
+"important": false
+},
+{
+"name": "Bodoc",
+"important": false
+},
+{
+"name": "Bodrogu Nou hc",
+"important": false
+},
+{
+"name": "Bogata Mureș hc",
+"important": false
+},
+{
+"name": "Bogdana h",
+"important": false
+},
+{
+"name": "Boiu Bihor hc",
+"important": false
+},
+{
+"name": "Boju",
+"important": false
+},
+{
+"name": "Bolcaș Hm",
+"important": false
+},
+{
+"name": "Boldești hc",
+"important": false
+},
+{
+"name": "Boldur H",
+"important": false
+},
+{
+"name": "Bologa hc",
+"important": false
+},
+{
+"name": "Bolovăniș hc",
+"important": false
+},
+{
+"name": "Bonțești hc",
+"important": false
+},
+{
+"name": "Bonțida",
+"important": false
+},
+{
+"name": "Bordei hc",
+"important": false
+},
+{
+"name": "Borla Hm",
+"important": false
+},
+{
+"name": "Borlești Argeș hc",
+"important": false
+},
+{
+"name": "Boroșneu Mare H",
+"important": false
+},
+{
+"name": "Borzești Bacău",
+"important": false
+},
+{
+"name": "Borzești Bacău h",
+"important": false
+},
+{
+"name": "Borzia",
+"important": false
+},
+{
+"name": "Bota Sat h",
+"important": false
+},
+{
+"name": "Boteni hc",
+"important": false
+},
+{
+"name": "Botiz Hm",
+"important": false
+},
+{
+"name": "Boureni hcv",
+"important": false
+},
+{
+"name": "Bradu de Sus",
+"important": false
+},
+{
+"name": "Braniștea hc",
+"important": false
+},
+{
+"name": "Bratca",
+"important": false
+},
+{
+"name": "Brateș H",
+"important": false
+},
+{
+"name": "Brazi",
+"important": false
+},
+{
+"name": "Brădești hc",
+"important": false
+},
+{
+"name": "Brădet Hm",
+"important": false
+},
+{
+"name": "Brădișoru de Jos hc",
+"important": false
+},
+{
+"name": "Brăhășoaia hc",
+"important": false
+},
+{
+"name": "Brăișoru",
+"important": false
+},
+{
+"name": "Brănești",
+"important": false
+},
+{
+"name": "Brănești Sat hc",
+"important": false
+},
+{
+"name": "Brăneț hc",
+"important": false
+},
+{
+"name": "Brănișca PO",
+"important": false
+},
+{
+"name": "Brătășanca hc",
+"important": false
+},
+{
+"name": "Brătei h",
+"important": false
+},
+{
+"name": "Brăteni h",
+"important": false
+},
+{
+"name": "Brâncovenești hc",
+"important": false
+},
+{
+"name": "Brâncoveni",
+"important": false
+},
+{
+"name": "Breaza Nord",
+"important": false
+},
+{
+"name": "Brebu",
+"important": false
+},
+{
+"name": "Bretea Mureșană h",
+"important": false
+},
+{
+"name": "Bretea Streiului",
+"important": false
+},
+{
+"name": "Brețcu",
+"important": false
+},
+{
+"name": "Broșteni",
+"important": false
+},
+{
+"name": "Brusturoasa hc",
+"important": false
+},
+{
+"name": "Bucești hc",
+"important": false
+},
+{
+"name": "Bucșani hc",
+"important": false
+},
+{
+"name": "Bucșani Vâlcea h",
+"important": false
+},
+{
+"name": "Bucșenești hc",
+"important": false
+},
+{
+"name": "București Basarab",
+"important": false
+},
+{
+"name": "București Basarab h",
+"important": false
+},
+{
+"name": "București Băneasa",
+"important": false
+},
+{
+"name": "București Progresu",
+"important": false
+},
+{
+"name": "București Sud Gr.C",
+"important": false
+},
+{
+"name": "București Triaj hc",
+"important": false
+},
+{
+"name": "București Vest",
+"important": false
+},
+{
+"name": "Bucureștii Noi",
+"important": false
+},
+{
+"name": "Buda",
+"important": false
+},
+{
+"name": "Budăi hc",
+"important": false
+},
+{
+"name": "Budești",
+"important": false
+},
+{
+"name": "Budești Cluj H",
+"important": false
+},
+{
+"name": "Budieni hc",
+"important": false
+},
+{
+"name": "Budila H",
+"important": false
+},
+{
+"name": "Buhăceni hc",
+"important": false
+},
+{
+"name": "Bujoreni Vâlcea",
+"important": false
+},
+{
+"name": "Bulboaca hc",
+"important": false
+},
+{
+"name": "Bulz",
+"important": false
+},
+{
+"name": "Bumbești",
+"important": false
+},
+{
+"name": "Bunești h",
+"important": false
+},
+{
+"name": "Bungețel h",
+"important": false
+},
+{
+"name": "Burjuc h",
+"important": false
+},
+{
+"name": "Bursuceni hc",
+"important": false
+},
+{
+"name": "Bușag",
+"important": false
+},
+{
+"name": "Butan Hm",
+"important": false
+},
+{
+"name": "Butoiești",
+"important": false
+},
+{
+"name": "Buzău Nord",
+"important": false
+},
+{
+"name": "Buzău Sud",
+"important": false
+},
+{
+"name": "Buzescu Hm",
+"important": false
+},
+{
+"name": "C.A.Rosetti Hm",
+"important": false
+},
+{
+"name": "C.C.H Dej h.",
+"important": false
+},
+{
+"name": "C.I.L. hc",
+"important": false
+},
+{
+"name": "Cacica",
+"important": false
+},
+{
+"name": "Cadia hc",
+"important": false
+},
+{
+"name": "Caila hc",
+"important": false
+},
+{
+"name": "Canton 217 h",
+"important": false
+},
+{
+"name": "Canton 239 + 700 h",
+"important": false
+},
+{
+"name": "Canton 282 h",
+"important": false
+},
+{
+"name": "Canton 97 + 770",
+"important": false
+},
+{
+"name": "Canton nr 9 h",
+"important": false
+},
+{
+"name": "Caracău h",
+"important": false
+},
+{
+"name": "Caralița hc",
+"important": false
+},
+{
+"name": "Caransebeș hc",
+"important": false
+},
+{
+"name": "Carasa hc",
+"important": false
+},
+{
+"name": "Cariera Leasa hc",
+"important": false
+},
+{
+"name": "Carpați h",
+"important": false
+},
+{
+"name": "Castelu hc",
+"important": false
+},
+{
+"name": "Cataloi",
+"important": false
+},
+{
+"name": "Cața Hm",
+"important": false
+},
+{
+"name": "Cazaci hc",
+"important": false
+},
+{
+"name": "Căciulați",
+"important": false
+},
+{
+"name": "Căiuți",
+"important": false
+},
+{
+"name": "Călan Băi",
+"important": false
+},
+{
+"name": "Călărași Nord",
+"important": false
+},
+{
+"name": "Călărași Turda Hm",
+"important": false
+},
+{
+"name": "Căldăraru h",
+"important": false
+},
+{
+"name": "Călimănești Vrancea h",
+"important": false
+},
+{
+"name": "Călina",
+"important": false
+},
+{
+"name": "Călinești",
+"important": false
+},
+{
+"name": "Cămara Sighet",
+"important": false
+},
+{
+"name": "Căpăt H",
+"important": false
+},
+{
+"name": "Căpâlna pe Someș hc",
+"important": false
+},
+{
+"name": "Căpruța hc",
+"important": false
+},
+{
+"name": "Cărpiniș",
+"important": false
+},
+{
+"name": "Cășeiu Hm",
+"important": false
+},
+{
+"name": "Cătălina h",
+"important": false
+},
+{
+"name": "Căvăran",
+"important": false
+},
+{
+"name": "Câineni",
+"important": false
+},
+{
+"name": "Câlnic hc",
+"important": false
+},
+{
+"name": "Câmpia Sălaj hc",
+"important": false
+},
+{
+"name": "Câmpu Libertății",
+"important": false
+},
+{
+"name": "Câmpulung Est",
+"important": false
+},
+{
+"name": "Câmpuri Surduc Hm",
+"important": false
+},
+{
+"name": "Cândești hc",
+"important": false
+},
+{
+"name": "Cânepiști Hm",
+"important": false
+},
+{
+"name": "Cârbești",
+"important": false
+},
+{
+"name": "Cârcea Hm",
+"important": false
+},
+{
+"name": "Cârța hc",
+"important": false
+},
+{
+"name": "Cârțani hc",
+"important": false
+},
+{
+"name": "Câțcău",
+"important": false
+},
+{
+"name": "Ceamurlia de Jos Hm",
+"important": false
+},
+{
+"name": "Cebza hc",
+"important": false
+},
+{
+"name": "Cefa",
+"important": false
+},
+{
+"name": "Cenad",
+"important": false
+},
+{
+"name": "Ceplenița hc",
+"important": false
+},
+{
+"name": "Cerăt h.",
+"important": false
+},
+{
+"name": "Cernele",
+"important": false
+},
+{
+"name": "Cerneteaz hc",
+"important": false
+},
+{
+"name": "Cernica hc",
+"important": false
+},
+{
+"name": "Cetatea de Baltă Hm",
+"important": false
+},
+{
+"name": "Cetatea hc",
+"important": false
+},
+{
+"name": "Cezieni hc",
+"important": false
+},
+{
+"name": "Checea Sat",
+"important": false
+},
+{
+"name": "Chețani hc",
+"important": false
+},
+{
+"name": "Chevereș hc",
+"important": false
+},
+{
+"name": "Chiajna",
+"important": false
+},
+{
+"name": "Chichiș hc",
+"important": false
+},
+{
+"name": "Chinezu h",
+"important": false
+},
+{
+"name": "Chintelnic h.",
+"important": false
+},
+{
+"name": "Chiraftei hc",
+"important": false
+},
+{
+"name": "Chiraleș hc",
+"important": false
+},
+{
+"name": "Chiriacu",
+"important": false
+},
+{
+"name": "Chiribiș hc",
+"important": false
+},
+{
+"name": "Chirileu hc",
+"important": false
+},
+{
+"name": "Chizătău",
+"important": false
+},
+{
+"name": "Cicârlău",
+"important": false
+},
+{
+"name": "Ciceu Cristur hc",
+"important": false
+},
+{
+"name": "Ciceu Mihaești hc",
+"important": false
+},
+{
+"name": "Cilibia",
+"important": false
+},
+{
+"name": "Ciobotani h",
+"important": false
+},
+{
+"name": "Ciocanești",
+"important": false
+},
+{
+"name": "Ciochina hc",
+"important": false
+},
+{
+"name": "Ciochiuța Hm",
+"important": false
+},
+{
+"name": "Ciocmani hc",
+"important": false
+},
+{
+"name": "Ciolpani",
+"important": false
+},
+{
+"name": "Ciopea h",
+"important": false
+},
+{
+"name": "Ciorani",
+"important": false
+},
+{
+"name": "Cipău Hm",
+"important": false
+},
+{
+"name": "Ciprian Porumbescu",
+"important": false
+},
+{
+"name": "Cireșoaia Hm",
+"important": false
+},
+{
+"name": "Cireșu",
+"important": false
+},
+{
+"name": "Cislău",
+"important": false
+},
+{
+"name": "Cistei hc",
+"important": false
+},
+{
+"name": "Ciucea",
+"important": false
+},
+{
+"name": "Ciudanovița hc",
+"important": false
+},
+{
+"name": "Ciumeghiu",
+"important": false
+},
+{
+"name": "Ciumești",
+"important": false
+},
+{
+"name": "Ciurea",
+"important": false
+},
+{
+"name": "Clarii Vii hc",
+"important": false
+},
+{
+"name": "Cliciova",
+"important": false
+},
+{
+"name": "Clondiru",
+"important": false
+},
+{
+"name": "Clucereasa",
+"important": false
+},
+{
+"name": "Cluj Napoca Est",
+"important": false
+},
+{
+"name": "Clujana h",
+"important": false
+},
+{
+"name": "Cociu hc",
+"important": false
+},
+{
+"name": "Cogealac",
+"important": false
+},
+{
+"name": "Cojocaru hc",
+"important": false
+},
+{
+"name": "Cojocna",
+"important": false
+},
+{
+"name": "Coldău",
+"important": false
+},
+{
+"name": "Colibași Hm",
+"important": false
+},
+{
+"name": "Colțan Hm",
+"important": false
+},
+{
+"name": "Comana",
+"important": false
+},
+{
+"name": "Comlaus hc",
+"important": false
+},
+{
+"name": "Conop PO",
+"important": false
+},
+{
+"name": "Conțești hc",
+"important": false
+},
+{
+"name": "Copăcioasa",
+"important": false
+},
+{
+"name": "Coplean hc",
+"important": false
+},
+{
+"name": "Corbu",
+"important": false
+},
+{
+"name": "Corlăteni hc",
+"important": false
+},
+{
+"name": "Corlățești",
+"important": false
+},
+{
+"name": "Cornățel Moldova hc",
+"important": false
+},
+{
+"name": "Cornea hc",
+"important": false
+},
+{
+"name": "Cornești Târnava hc",
+"important": false
+},
+{
+"name": "Cornet",
+"important": false
+},
+{
+"name": "Corni hc",
+"important": false
+},
+{
+"name": "Cornurile hc",
+"important": false
+},
+{
+"name": "Cornuțel Banat",
+"important": false
+},
+{
+"name": "Coroiu hcv",
+"important": false
+},
+{
+"name": "Cosmești",
+"important": false
+},
+{
+"name": "Costești Iași hc",
+"important": false
+},
+{
+"name": "Costinești",
+"important": false
+},
+{
+"name": "Costișa Hm",
+"important": false
+},
+{
+"name": "Coșbuc",
+"important": false
+},
+{
+"name": "Coșlariu",
+"important": false
+},
+{
+"name": "Coșna Hm",
+"important": false
+},
+{
+"name": "Coșteiu hc",
+"important": false
+},
+{
+"name": "Coșteiu Mare",
+"important": false
+},
+{
+"name": "Cotești",
+"important": false
+},
+{
+"name": "Cotnari",
+"important": false
+},
+{
+"name": "Coțofenești hc",
+"important": false
+},
+{
+"name": "Coțofeni",
+"important": false
+},
+{
+"name": "Covasna",
+"important": false
+},
+{
+"name": "Covragiu h",
+"important": false
+},
+{
+"name": "Cozia Hm",
+"important": false
+},
+{
+"name": "Craiova Triaj hc",
+"important": false
+},
+{
+"name": "Crasna",
+"important": false
+},
+{
+"name": "Crăciunel",
+"important": false
+},
+{
+"name": "Crăciunești hc",
+"important": false
+},
+{
+"name": "Crăiești h",
+"important": false
+},
+{
+"name": "Crângu lui Bot",
+"important": false
+},
+{
+"name": "Crângul lui Tei hc",
+"important": false
+},
+{
+"name": "Cricov",
+"important": false
+},
+{
+"name": "Cristești Jijia Fr",
+"important": false
+},
+{
+"name": "Cristești Pașcani hc",
+"important": false
+},
+{
+"name": "Cristian",
+"important": false
+},
+{
+"name": "Cristian Sibiu",
+"important": false
+},
+{
+"name": "Criva h",
+"important": false
+},
+{
+"name": "Crivadia",
+"important": false
+},
+{
+"name": "Crivina",
+"important": false
+},
+{
+"name": "Cruceni",
+"important": false
+},
+{
+"name": "Crușovăț",
+"important": false
+},
+{
+"name": "Cuceu Salaj hc",
+"important": false
+},
+{
+"name": "Cuci Hm",
+"important": false
+},
+{
+"name": "Cuciulat",
+"important": false
+},
+{
+"name": "Cucuieți Sudiți hc",
+"important": false
+},
+{
+"name": "Cunta",
+"important": false
+},
+{
+"name": "Curcani",
+"important": false
+},
+{
+"name": "Curtuișeni Hm",
+"important": false
+},
+{
+"name": "Cut hc",
+"important": false
+},
+{
+"name": "Daești Hm",
+"important": false
+},
+{
+"name": "Dagâța",
+"important": false
+},
+{
+"name": "Daia PO",
+"important": false
+},
+{
+"name": "Daneș",
+"important": false
+},
+{
+"name": "Dăneasa hc",
+"important": false
+},
+{
+"name": "Dănești hc",
+"important": false
+},
+{
+"name": "Dărmănești",
+"important": false
+},
+{
+"name": "Dâlga Hm",
+"important": false
+},
+{
+"name": "Dâmbovicioara h",
+"important": false
+},
+{
+"name": "Dâmbu",
+"important": false
+},
+{
+"name": "Dângeni",
+"important": false
+},
+{
+"name": "Dângeni Nord hc",
+"important": false
+},
+{
+"name": "Dârste",
+"important": false
+},
+{
+"name": "Dârza hc",
+"important": false
+},
+{
+"name": "Deaj hc",
+"important": false
+},
+{
+"name": "Dealu Robului h",
+"important": false
+},
+{
+"name": "Dealu Ștefăniței",
+"important": false
+},
+{
+"name": "Decea hc",
+"important": false
+},
+{
+"name": "Deda Bistra",
+"important": false
+},
+{
+"name": "Dedulești",
+"important": false
+},
+{
+"name": "Dej",
+"important": false
+},
+{
+"name": "Denta hc",
+"important": false
+},
+{
+"name": "Depoul Buc. Triaj h",
+"important": false
+},
+{
+"name": "Derșida hc",
+"important": false
+},
+{
+"name": "Deveselu",
+"important": false
+},
+{
+"name": "Dezmir hc",
+"important": false
+},
+{
+"name": "Dinamica h",
+"important": false
+},
+{
+"name": "Diosig",
+"important": false
+},
+{
+"name": "Ditrău",
+"important": false
+},
+{
+"name": "Dobeni H",
+"important": false
+},
+{
+"name": "Dobra",
+"important": false
+},
+{
+"name": "Dobrei P. aj. M",
+"important": false
+},
+{
+"name": "Docăneasa Hm",
+"important": false
+},
+{
+"name": "Dodești hc",
+"important": false
+},
+{
+"name": "Dofteana Bacău",
+"important": false
+},
+{
+"name": "Doicești",
+"important": false
+},
+{
+"name": "Doicești hc",
+"important": false
+},
+{
+"name": "Domașnea Cornea Hm",
+"important": false
+},
+{
+"name": "Domănești Hm",
+"important": false
+},
+{
+"name": "Domnești pe Șieu hc",
+"important": false
+},
+{
+"name": "Domnești Târg hc",
+"important": false
+},
+{
+"name": "Domneștii de Sus hc",
+"important": false
+},
+{
+"name": "Dor Mărunt",
+"important": false
+},
+{
+"name": "Dor Mărunt Sat h",
+"important": false
+},
+{
+"name": "Dorna Candrenilor hc",
+"important": false
+},
+{
+"name": "Dornești",
+"important": false
+},
+{
+"name": "Dorobanțu",
+"important": false
+},
+{
+"name": "Dorohoi",
+"important": false
+},
+{
+"name": "Dorolțu hc",
+"important": false
+},
+{
+"name": "Dragalina Hm",
+"important": false
+},
+{
+"name": "Dragoș Vodă",
+"important": false
+},
+{
+"name": "Drăgănești Prahova",
+"important": false
+},
+{
+"name": "Drăghici",
+"important": false
+},
+{
+"name": "Drăguțești h",
+"important": false
+},
+{
+"name": "Dridif hc",
+"important": false
+},
+{
+"name": "Dridu",
+"important": false
+},
+{
+"name": "Drobeta T.Severin Est Hm",
+"important": false
+},
+{
+"name": "Drobeta T.Severin Mf.",
+"important": false
+},
+{
+"name": "Dudești",
+"important": false
+},
+{
+"name": "Dudeștii Noi Hm",
+"important": false
+},
+{
+"name": "Dudeștii Vechi",
+"important": false
+},
+{
+"name": "Dumbrava Hm",
+"important": false
+},
+{
+"name": "Dumbrăvioara",
+"important": false
+},
+{
+"name": "Dumbrăvița Bârsei Hm",
+"important": false
+},
+{
+"name": "Dumești hc",
+"important": false
+},
+{
+"name": "Dunărea Hm",
+"important": false
+},
+{
+"name": "Ecaterina Teodoroiu",
+"important": false
+},
+{
+"name": "Erbiceni hc",
+"important": false
+},
+{
+"name": "Erghevita hc",
+"important": false
+},
+{
+"name": "Ezeris Hc",
+"important": false
+},
+{
+"name": "Ezureni h",
+"important": false
+},
+{
+"name": "Faraoani",
+"important": false
+},
+{
+"name": "Făget Teleajen",
+"important": false
+},
+{
+"name": "Fălcoiu hc",
+"important": false
+},
+{
+"name": "Făncica h.",
+"important": false
+},
+{
+"name": "Fărcașele",
+"important": false
+},
+{
+"name": "Fâlfani Hm",
+"important": false
+},
+{
+"name": "Fârțănești hc",
+"important": false
+},
+{
+"name": "Feisa hc",
+"important": false
+},
+{
+"name": "Feldioara",
+"important": false
+},
+{
+"name": "Feldru Hm",
+"important": false
+},
+{
+"name": "Feliceni hc",
+"important": false
+},
+{
+"name": "Felnac Hm",
+"important": false
+},
+{
+"name": "Feneș hc",
+"important": false
+},
+{
+"name": "Ferma Ciala H",
+"important": false
+},
+{
+"name": "Fersig hc",
+"important": false
+},
+{
+"name": "Fiad Hm",
+"important": false
+},
+{
+"name": "Fibiș hc",
+"important": false
+},
+{
+"name": "Fieni",
+"important": false
+},
+{
+"name": "Fiezel",
+"important": false
+},
+{
+"name": "Filești",
+"important": false
+},
+{
+"name": "Fișcălia",
+"important": false
+},
+{
+"name": "Floreni",
+"important": false
+},
+{
+"name": "Florești hc",
+"important": false
+},
+{
+"name": "Foltești",
+"important": false
+},
+{
+"name": "Frăsinet",
+"important": false
+},
+{
+"name": "Frățești",
+"important": false
+},
+{
+"name": "Frumușița",
+"important": false
+},
+{
+"name": "Frunzănești",
+"important": false
+},
+{
+"name": "Frunzeasca",
+"important": false
+},
+{
+"name": "Fulga hc",
+"important": false
+},
+{
+"name": "Fundata hc",
+"important": false
+},
+{
+"name": "Fundătura hc",
+"important": false
+},
+{
+"name": "Fusea",
+"important": false
+},
+{
+"name": "Gaești Sud hc",
+"important": false
+},
+{
+"name": "Galbeni",
+"important": false
+},
+{
+"name": "Găgeni hcv",
+"important": false
+},
+{
+"name": "Găiseanca hc",
+"important": false
+},
+{
+"name": "Gălănești",
+"important": false
+},
+{
+"name": "Gălășeni hc",
+"important": false
+},
+{
+"name": "Gălăteni",
+"important": false
+},
+{
+"name": "Gălăuțaș",
+"important": false
+},
+{
+"name": "Gălbinași Hm",
+"important": false
+},
+{
+"name": "Găneasa hc",
+"important": false
+},
+{
+"name": "Găneasa Olt h",
+"important": false
+},
+{
+"name": "Gănești hcv",
+"important": false
+},
+{
+"name": "Gărleni",
+"important": false
+},
+{
+"name": "Gătaia",
+"important": false
+},
+{
+"name": "Găvănel hcv",
+"important": false
+},
+{
+"name": "Găvojdia",
+"important": false
+},
+{
+"name": "Gâlgău",
+"important": false
+},
+{
+"name": "Gâlgău h",
+"important": false
+},
+{
+"name": "Gârbău",
+"important": false
+},
+{
+"name": "Gârbovu H",
+"important": false
+},
+{
+"name": "Gârliște Hm",
+"important": false
+},
+{
+"name": "Gârnița Hm",
+"important": false
+},
+{
+"name": "Gelu H",
+"important": false
+},
+{
+"name": "General Eremia Grigorescu",
+"important": false
+},
+{
+"name": "General Gh. Avramescu",
+"important": false
+},
+{
+"name": "General Traian Moșoiu",
+"important": false
+},
+{
+"name": "Gheaba 2",
+"important": false
+},
+{
+"name": "Gherteniș hc",
+"important": false
+},
+{
+"name": "Ghidigeni Hm",
+"important": false
+},
+{
+"name": "Ghioroc",
+"important": false
+},
+{
+"name": "Ghiroda",
+"important": false
+},
+{
+"name": "Giarmata",
+"important": false
+},
+{
+"name": "Gilort",
+"important": false
+},
+{
+"name": "Giorocuța h",
+"important": false
+},
+{
+"name": "Giroc hc",
+"important": false
+},
+{
+"name": "Giulvăz H",
+"important": false
+},
+{
+"name": "Giurtelec hc",
+"important": false
+},
+{
+"name": "Gligorești",
+"important": false
+},
+{
+"name": "Glodu Someșului",
+"important": false
+},
+{
+"name": "Glogovăț",
+"important": false
+},
+{
+"name": "Glogoveț h.",
+"important": false
+},
+{
+"name": "Goioasa Hm",
+"important": false
+},
+{
+"name": "Golenți",
+"important": false
+},
+{
+"name": "Gornești Mureș H",
+"important": false
+},
+{
+"name": "Govora",
+"important": false
+},
+{
+"name": "Grajduri",
+"important": false
+},
+{
+"name": "Grădinari",
+"important": false
+},
+{
+"name": "Grădinița",
+"important": false
+},
+{
+"name": "Grădiștea",
+"important": false
+},
+{
+"name": "Greci Hm",
+"important": false
+},
+{
+"name": "Grindeni",
+"important": false
+},
+{
+"name": "Grivița hc",
+"important": false
+},
+{
+"name": "Gropeni hc",
+"important": false
+},
+{
+"name": "Grozăvești Hm",
+"important": false
+},
+{
+"name": "Grupa Tehnică Caracal",
+"important": false
+},
+{
+"name": "Gugești",
+"important": false
+},
+{
+"name": "Gura Arieșului hc",
+"important": false
+},
+{
+"name": "Gura Bâscii",
+"important": false
+},
+{
+"name": "Gura Humorului",
+"important": false
+},
+{
+"name": "Gura Motrului",
+"important": false
+},
+{
+"name": "Gura Putnei",
+"important": false
+},
+{
+"name": "Gura Văii",
+"important": false
+},
+{
+"name": "Gura Vitioarei PO",
+"important": false
+},
+{
+"name": "Gurasada PO",
+"important": false
+},
+{
+"name": "Guruslău hc",
+"important": false
+},
+{
+"name": "Halmeu",
+"important": false
+},
+{
+"name": "Hanu Conachi",
+"important": false
+},
+{
+"name": "Hălăucești",
+"important": false
+},
+{
+"name": "Hălmagiu",
+"important": false
+},
+{
+"name": "Hămeiuș h",
+"important": false
+},
+{
+"name": "Hărman",
+"important": false
+},
+{
+"name": "Hășag hc",
+"important": false
+},
+{
+"name": "Hătcărău hc",
+"important": false
+},
+{
+"name": "Hârlău",
+"important": false
+},
+{
+"name": "Hârșești Hm",
+"important": false
+},
+{
+"name": "Hodoni H",
+"important": false
+},
+{
+"name": "Hodora hc",
+"important": false
+},
+{
+"name": "Holboca",
+"important": false
+},
+{
+"name": "Holdea Hm",
+"important": false
+},
+{
+"name": "Homorâciu Hm",
+"important": false
+},
+{
+"name": "Horodnic hc",
+"important": false
+},
+{
+"name": "Hotoan hc",
+"important": false
+},
+{
+"name": "Iablanița",
+"important": false
+},
+{
+"name": "Iacobeni",
+"important": false
+},
+{
+"name": "Iacobenii Vechi hc",
+"important": false
+},
+{
+"name": "Ialomița",
+"important": false
+},
+{
+"name": "Iclod",
+"important": false
+},
+{
+"name": "Ideciu de Jos hc",
+"important": false
+},
+{
+"name": "Igiroasa Hm",
+"important": false
+},
+{
+"name": "Ilba",
+"important": false
+},
+{
+"name": "Ileanda",
+"important": false
+},
+{
+"name": "Ilia",
+"important": false
+},
+{
+"name": "Ilieni hc",
+"important": false
+},
+{
+"name": "Ilovița h",
+"important": false
+},
+{
+"name": "Ilteu",
+"important": false
+},
+{
+"name": "Ilva Mare",
+"important": false
+},
+{
+"name": "Imeci Hm",
+"important": false
+},
+{
+"name": "Inău hc",
+"important": false
+},
+{
+"name": "Independența",
+"important": false
+},
+{
+"name": "Ineu",
+"important": false
+},
+{
+"name": "Inotești",
+"important": false
+},
+{
+"name": "Ion Luca Caragiale",
+"important": false
+},
+{
+"name": "Ion Luca Caragiale Vest",
+"important": false
+},
+{
+"name": "Ionești",
+"important": false
+},
+{
+"name": "Ionești Gorj hc",
+"important": false
+},
+{
+"name": "Ipu",
+"important": false
+},
+{
+"name": "Islaz",
+"important": false
+},
+{
+"name": "Ișalnița",
+"important": false
+},
+{
+"name": "Ișalnița hc",
+"important": false
+},
+{
+"name": "Itești",
+"important": false
+},
+{
+"name": "Ivănești hc",
+"important": false
+},
+{
+"name": "Ivești",
+"important": false
+},
+{
+"name": "Izvin hc",
+"important": false
+},
+{
+"name": "Izvoarele hc",
+"important": false
+},
+{
+"name": "Întorsura Buzăului",
+"important": false
+},
+{
+"name": "Jabăr Hm",
+"important": false
+},
+{
+"name": "Jebel",
+"important": false
+},
+{
+"name": "Jebuc hc",
+"important": false
+},
+{
+"name": "Jegălia",
+"important": false
+},
+{
+"name": "Jena Hm",
+"important": false
+},
+{
+"name": "Jianca",
+"important": false
+},
+{
+"name": "Jidoștița h",
+"important": false
+},
+{
+"name": "Jidvei",
+"important": false
+},
+{
+"name": "Jijia hc",
+"important": false
+},
+{
+"name": "Jilava",
+"important": false
+},
+{
+"name": "Jimbolia",
+"important": false
+},
+{
+"name": "Jiu Hm",
+"important": false
+},
+{
+"name": "Joia Mare hc",
+"important": false
+},
+{
+"name": "Josenii Bârgăului hc",
+"important": false
+},
+{
+"name": "Jucu",
+"important": false
+},
+{
+"name": "Jucu de Jos hc",
+"important": false
+},
+{
+"name": "Jupânești Hm",
+"important": false
+},
+{
+"name": "KM 105 600 h",
+"important": false
+},
+{
+"name": "KM 107 000 h",
+"important": false
+},
+{
+"name": "KM 109 000 h",
+"important": false
+},
+{
+"name": "KM 25 700 h",
+"important": false
+},
+{
+"name": "KM 318 h",
+"important": false
+},
+{
+"name": "KM 355 100 h",
+"important": false
+},
+{
+"name": "KM 49 800 h",
+"important": false
+},
+{
+"name": "KM 74 600 hc",
+"important": false
+},
+{
+"name": "Km. 9 820 ",
+"important": false
+},
+{
+"name": "Lacu Crișului h",
+"important": false
+},
+{
+"name": "Lacu Sărat",
+"important": false
+},
+{
+"name": "Lainici",
+"important": false
+},
+{
+"name": "Lalașinț PO",
+"important": false
+},
+{
+"name": "Larga Jijia",
+"important": false
+},
+{
+"name": "Larion Hm",
+"important": false
+},
+{
+"name": "Laslău hc",
+"important": false
+},
+{
+"name": "Lazărea hc",
+"important": false
+},
+{
+"name": "Lăpugiu",
+"important": false
+},
+{
+"name": "Lăzărești",
+"important": false
+},
+{
+"name": "Lechința",
+"important": false
+},
+{
+"name": "Lemnia hc",
+"important": false
+},
+{
+"name": "Leorda",
+"important": false
+},
+{
+"name": "Leordeni Argeș",
+"important": false
+},
+{
+"name": "Leordina",
+"important": false
+},
+{
+"name": "Leordina hc",
+"important": false
+},
+{
+"name": "Lespezi",
+"important": false
+},
+{
+"name": "Lespezi Bacău hc",
+"important": false
+},
+{
+"name": "Leș Bihor Hm",
+"important": false
+},
+{
+"name": "Leșu Ilvei Hm",
+"important": false
+},
+{
+"name": "Letca",
+"important": false
+},
+{
+"name": "Letea h",
+"important": false
+},
+{
+"name": "Lețcani",
+"important": false
+},
+{
+"name": "Leu",
+"important": false
+},
+{
+"name": "Lipănești hc",
+"important": false
+},
+{
+"name": "Lișava",
+"important": false
+},
+{
+"name": "Liteni",
+"important": false
+},
+{
+"name": "Livada Someș hc",
+"important": false
+},
+{
+"name": "Livadia hc",
+"important": false
+},
+{
+"name": "Livezeni",
+"important": false
+},
+{
+"name": "Livezi Ciuc",
+"important": false
+},
+{
+"name": "Livezile Bârgăului hc",
+"important": false
+},
+{
+"name": "Loamneș Hm",
+"important": false
+},
+{
+"name": "Lovrin",
+"important": false
+},
+{
+"name": "Lucăcești",
+"important": false
+},
+{
+"name": "Luduș Sat hc",
+"important": false
+},
+{
+"name": "Lugoj Nord h",
+"important": false
+},
+{
+"name": "Luica hc",
+"important": false
+},
+{
+"name": "Luna h",
+"important": false
+},
+{
+"name": "Lunca Banului hc",
+"important": false
+},
+{
+"name": "Lunca Bradului",
+"important": false
+},
+{
+"name": "Lunca Budieni Hm",
+"important": false
+},
+{
+"name": "Lunca de Mijloc",
+"important": false
+},
+{
+"name": "Lunca de Sus",
+"important": false
+},
+{
+"name": "Lunca hc",
+"important": false
+},
+{
+"name": "Lunca Ilvei",
+"important": false
+},
+{
+"name": "Lunca Jiului hc",
+"important": false
+},
+{
+"name": "Lunca la Tisa hc",
+"important": false
+},
+{
+"name": "Lunca Moților hc",
+"important": false
+},
+{
+"name": "Lunca Mureș hc",
+"important": false
+},
+{
+"name": "Lunca Siretului hc",
+"important": false
+},
+{
+"name": "Luncavița h",
+"important": false
+},
+{
+"name": "Lungești h",
+"important": false
+},
+{
+"name": "Lustic h",
+"important": false
+},
+{
+"name": "Lutița h",
+"important": false
+},
+{
+"name": "Macău hc",
+"important": false
+},
+{
+"name": "Maglavit hcv",
+"important": false
+},
+{
+"name": "Malnaș Băi",
+"important": false
+},
+{
+"name": "Malnaș hc",
+"important": false
+},
+{
+"name": "Malu Alb hc",
+"important": false
+},
+{
+"name": "Malu hc",
+"important": false
+},
+{
+"name": "Malu Mare Hm",
+"important": false
+},
+{
+"name": "Mareșal Constantin Prezan",
+"important": false
+},
+{
+"name": "Margina",
+"important": false
+},
+{
+"name": "Marginea Bihor hc",
+"important": false
+},
+{
+"name": "Marna hc",
+"important": false
+},
+{
+"name": "Mateiaș hc",
+"important": false
+},
+{
+"name": "Mateieni hc",
+"important": false
+},
+{
+"name": "Măceu hc",
+"important": false
+},
+{
+"name": "Mădăraș Bihor hc",
+"important": false
+},
+{
+"name": "Mădăraș Ciuc Hm",
+"important": false
+},
+{
+"name": "Măgheruș Șieu",
+"important": false
+},
+{
+"name": "Măgura Hm",
+"important": false
+},
+{
+"name": "Măgura Ilvei",
+"important": false
+},
+{
+"name": "Măgurele Prahova",
+"important": false
+},
+{
+"name": "Măgurele Prahova N. hc",
+"important": false
+},
+{
+"name": "Măgurele Sud hc",
+"important": false
+},
+{
+"name": "Măierus hc",
+"important": false
+},
+{
+"name": "Mălăești hc",
+"important": false
+},
+{
+"name": "Măldăeni Hm",
+"important": false
+},
+{
+"name": "Mănărade hc",
+"important": false
+},
+{
+"name": "Mănăștur",
+"important": false
+},
+{
+"name": "Măneciu",
+"important": false
+},
+{
+"name": "Măneciu Pământeni hc",
+"important": false
+},
+{
+"name": "Mărișelu",
+"important": false
+},
+{
+"name": "Mărunțișu hc",
+"important": false
+},
+{
+"name": "Mătăsaru Hm",
+"important": false
+},
+{
+"name": "Măureni Hm",
+"important": false
+},
+{
+"name": "Mânăstirea Turnu h",
+"important": false
+},
+{
+"name": "Mândra h",
+"important": false
+},
+{
+"name": "Mândra Oltului Hm",
+"important": false
+},
+{
+"name": "Mândrești hc",
+"important": false
+},
+{
+"name": "Mârșa hc",
+"important": false
+},
+{
+"name": "Mâsca Măderat hc",
+"important": false
+},
+{
+"name": "Medieșu Aurit",
+"important": false
+},
+{
+"name": "Mehadia",
+"important": false
+},
+{
+"name": "Mehadia Nouă Hm",
+"important": false
+},
+{
+"name": "Melini Valea Largă h",
+"important": false
+},
+{
+"name": "Mera",
+"important": false
+},
+{
+"name": "Mereni Lutoasa hc",
+"important": false
+},
+{
+"name": "Meri",
+"important": false
+},
+{
+"name": "Merișani Hm",
+"important": false
+},
+{
+"name": "Merișor",
+"important": false
+},
+{
+"name": "Mestecăniș",
+"important": false
+},
+{
+"name": "Mica hc",
+"important": false
+},
+{
+"name": "Micăsasa h",
+"important": false
+},
+{
+"name": "Miceștii de Câmpie hc",
+"important": false
+},
+{
+"name": "Micula",
+"important": false
+},
+{
+"name": "Mihai Bravu",
+"important": false
+},
+{
+"name": "Mihai Viteazu",
+"important": false
+},
+{
+"name": "Mihail Kogălniceanu",
+"important": false
+},
+{
+"name": "Mihăești",
+"important": false
+},
+{
+"name": "Mihăileni Hm",
+"important": false
+},
+{
+"name": "Miheșu de Câmpie",
+"important": false
+},
+{
+"name": "Miheșu de Câmpie Sat hc",
+"important": false
+},
+{
+"name": "Mija",
+"important": false
+},
+{
+"name": "Mijlocenii Bârgăului h",
+"important": false
+},
+{
+"name": "Milcov Hm",
+"important": false
+},
+{
+"name": "Milova",
+"important": false
+},
+{
+"name": "Mintia",
+"important": false
+},
+{
+"name": "Mintia h",
+"important": false
+},
+{
+"name": "Mioveni hc",
+"important": false
+},
+{
+"name": "Mirăslău hc",
+"important": false
+},
+{
+"name": "Mircea Vodă",
+"important": false
+},
+{
+"name": "Mircești",
+"important": false
+},
+{
+"name": "Mireșu Mare hm",
+"important": false
+},
+{
+"name": "Mirșid",
+"important": false
+},
+{
+"name": "Mititei hc",
+"important": false
+},
+{
+"name": "Moacșa H",
+"important": false
+},
+{
+"name": "Moara Vlăsiei",
+"important": false
+},
+{
+"name": "Mocrea hc",
+"important": false
+},
+{
+"name": "Moftin hcv",
+"important": false
+},
+{
+"name": "Mogoșeni Hm",
+"important": false
+},
+{
+"name": "Mogoșești hc",
+"important": false
+},
+{
+"name": "Mogoșoaia",
+"important": false
+},
+{
+"name": "Mohu Hm",
+"important": false
+},
+{
+"name": "Moldoveni",
+"important": false
+},
+{
+"name": "Molid",
+"important": false
+},
+{
+"name": "Moniom H",
+"important": false
+},
+{
+"name": "Monor Gledin",
+"important": false
+},
+{
+"name": "Morăreni hc",
+"important": false
+},
+{
+"name": "Moscu hc",
+"important": false
+},
+{
+"name": "Mostiștea hc",
+"important": false
+},
+{
+"name": "Moțăieni hc",
+"important": false
+},
+{
+"name": "Moțăței",
+"important": false
+},
+{
+"name": "Movila",
+"important": false
+},
+{
+"name": "Movila Dâmbovița hc",
+"important": false
+},
+{
+"name": "Movila Oii hc",
+"important": false
+},
+{
+"name": "Movileni hc",
+"important": false
+},
+{
+"name": "Muncel",
+"important": false
+},
+{
+"name": "Munor hc",
+"important": false
+},
+{
+"name": "Munteni",
+"important": false
+},
+{
+"name": "Munteni Buzău hc",
+"important": false
+},
+{
+"name": "Mureni",
+"important": false
+},
+{
+"name": "Murfatlar hc",
+"important": false
+},
+{
+"name": "Murgeanca",
+"important": false
+},
+{
+"name": "Muru hc",
+"important": false
+},
+{
+"name": "Musculești",
+"important": false
+},
+{
+"name": "Nădab",
+"important": false
+},
+{
+"name": "Nădășel hc",
+"important": false
+},
+{
+"name": "Nădejdea Hm",
+"important": false
+},
+{
+"name": "Nădejdea Sat h",
+"important": false
+},
+{
+"name": "Nădlac",
+"important": false
+},
+{
+"name": "Năsăud H",
+"important": false
+},
+{
+"name": "Negoiești h",
+"important": false
+},
+{
+"name": "Negreni h",
+"important": false
+},
+{
+"name": "Negrești Vaslui",
+"important": false
+},
+{
+"name": "Nehoiașu",
+"important": false
+},
+{
+"name": "Nehoiu",
+"important": false
+},
+{
+"name": "Nemeșești Hm",
+"important": false
+},
+{
+"name": "Nepos hc",
+"important": false
+},
+{
+"name": "Neptun",
+"important": false
+},
+{
+"name": "Nevrincea hc",
+"important": false
+},
+{
+"name": "Nichișeni",
+"important": false
+},
+{
+"name": "Nicolae Bălcescu",
+"important": false
+},
+{
+"name": "Nima hc",
+"important": false
+},
+{
+"name": "Nimigea",
+"important": false
+},
+{
+"name": "Nimigea hc",
+"important": false
+},
+{
+"name": "Nistorești hc",
+"important": false
+},
+{
+"name": "Nucet",
+"important": false
+},
+{
+"name": "Nușfalău",
+"important": false
+},
+{
+"name": "Ocisor hc",
+"important": false
+},
+{
+"name": "Ociu hc",
+"important": false
+},
+{
+"name": "Ocna Sibiului",
+"important": false
+},
+{
+"name": "Odoreu",
+"important": false
+},
+{
+"name": "Odorhei Sud h",
+"important": false
+},
+{
+"name": "Ogoarele hc",
+"important": false
+},
+{
+"name": "Ogra",
+"important": false
+},
+{
+"name": "Ohaba de Sub Piatră hc",
+"important": false
+},
+{
+"name": "Ohaba hc",
+"important": false
+},
+{
+"name": "Ojasca hc",
+"important": false
+},
+{
+"name": "Olteni",
+"important": false
+},
+{
+"name": "Oltenița",
+"important": false
+},
+{
+"name": "Olteț hc",
+"important": false
+},
+{
+"name": "Oncești hc",
+"important": false
+},
+{
+"name": "Oradea Est",
+"important": false
+},
+{
+"name": "Oradea Est Triaj h",
+"important": false
+},
+{
+"name": "Oradea Vest",
+"important": false
+},
+{
+"name": "Orbeni",
+"important": false
+},
+{
+"name": "Orlat",
+"important": false
+},
+{
+"name": "Orlești hc",
+"important": false
+},
+{
+"name": "Ormeniș hc",
+"important": false
+},
+{
+"name": "Orțișoara",
+"important": false
+},
+{
+"name": "Ostroveni h",
+"important": false
+},
+{
+"name": "Oșorhei",
+"important": false
+},
+{
+"name": "Otopeni Nord PO",
+"important": false
+},
+{
+"name": "Ovidiu",
+"important": false
+},
+{
+"name": "Ozun",
+"important": false
+},
+{
+"name": "Pajura Hm",
+"important": false
+},
+{
+"name": "Palanca",
+"important": false
+},
+{
+"name": "Palas",
+"important": false
+},
+{
+"name": "Paloș Ardeal hc",
+"important": false
+},
+{
+"name": "Pantelimon",
+"important": false
+},
+{
+"name": "Pantelimon Sud",
+"important": false
+},
+{
+"name": "Pantelimon Vest PO",
+"important": false
+},
+{
+"name": "Parângu Hm",
+"important": false
+},
+{
+"name": "Parc Divertisment Chiajna",
+"important": false
+},
+{
+"name": "Parc Mogoșoaia",
+"important": false
+},
+{
+"name": "Parța H",
+"important": false
+},
+{
+"name": "Pasajul Coșoveni hc",
+"important": false
+},
+{
+"name": "Pasărea",
+"important": false
+},
+{
+"name": "Pașcani Triaj h",
+"important": false
+},
+{
+"name": "Patinoar PO",
+"important": false
+},
+{
+"name": "Pavilion CFR Brașov Triaj",
+"important": false
+},
+{
+"name": "Pădureni Putna",
+"important": false
+},
+{
+"name": "Pădureni Timiș Hm",
+"important": false
+},
+{
+"name": "Păltineni hc",
+"important": false
+},
+{
+"name": "Pănade hc",
+"important": false
+},
+{
+"name": "Părhăuți hc",
+"important": false
+},
+{
+"name": "Păru hc",
+"important": false
+},
+{
+"name": "Pătârlagele",
+"important": false
+},
+{
+"name": "Pătroaia",
+"important": false
+},
+{
+"name": "Păulian",
+"important": false
+},
+{
+"name": "Păuliș",
+"important": false
+},
+{
+"name": "Păuliș hc",
+"important": false
+},
+{
+"name": "Pângărați",
+"important": false
+},
+{
+"name": "Pârscov",
+"important": false
+},
+{
+"name": "Pârțești hc",
+"important": false
+},
+{
+"name": "Pârvu hc",
+"important": false
+},
+{
+"name": "Pârvu Hm",
+"important": false
+},
+{
+"name": "Pecica",
+"important": false
+},
+{
+"name": "Peciu Nou",
+"important": false
+},
+{
+"name": "Peret hc",
+"important": false
+},
+{
+"name": "Periam",
+"important": false
+},
+{
+"name": "Perieți Hm",
+"important": false
+},
+{
+"name": "Periș",
+"important": false
+},
+{
+"name": "Periș Mureș hc",
+"important": false
+},
+{
+"name": "Perișoru",
+"important": false
+},
+{
+"name": "Perșani",
+"important": false
+},
+{
+"name": "Pesac hc",
+"important": false
+},
+{
+"name": "Pescărețu Mic H",
+"important": false
+},
+{
+"name": "Pescăruș h",
+"important": false
+},
+{
+"name": "Peșteana Jiu hc",
+"important": false
+},
+{
+"name": "Peștera Bolii h.",
+"important": false
+},
+{
+"name": "Peștera hc",
+"important": false
+},
+{
+"name": "Petelea hc",
+"important": false
+},
+{
+"name": "Petreu hc",
+"important": false
+},
+{
+"name": "Petriș pe Mureș hc",
+"important": false
+},
+{
+"name": "Petroșani Triaj h",
+"important": false
+},
+{
+"name": "Petroșnița hc",
+"important": false
+},
+{
+"name": "Petrova Hm",
+"important": false
+},
+{
+"name": "Piatra Craiului",
+"important": false
+},
+{
+"name": "Picioru Lupului Hm",
+"important": false
+},
+{
+"name": "Pielești",
+"important": false
+},
+{
+"name": "Pietrele Albe",
+"important": false
+},
+{
+"name": "Pietrișu hc",
+"important": false
+},
+{
+"name": "Pietroșița",
+"important": false
+},
+{
+"name": "Piscu hc",
+"important": false
+},
+{
+"name": "Piscu Rusului hc",
+"important": false
+},
+{
+"name": "Pișchia",
+"important": false
+},
+{
+"name": "Pitești Nord",
+"important": false
+},
+{
+"name": "Plaiu Vulcănești",
+"important": false
+},
+{
+"name": "Platonești hc",
+"important": false
+},
+{
+"name": "Plăieșu hc",
+"important": false
+},
+{
+"name": "Plătărești hc",
+"important": false
+},
+{
+"name": "Ploiești Est",
+"important": false
+},
+{
+"name": "Ploiești Est Post 1",
+"important": false
+},
+{
+"name": "Ploiești Nord",
+"important": false
+},
+{
+"name": "Ploiești Triaj hc",
+"important": false
+},
+{
+"name": "Plopeni",
+"important": false
+},
+{
+"name": "Plopeni Sat Hm",
+"important": false
+},
+{
+"name": "Plopi h",
+"important": false
+},
+{
+"name": "Plopșoru",
+"important": false
+},
+{
+"name": "Plopu",
+"important": false
+},
+{
+"name": "Plosca",
+"important": false
+},
+{
+"name": "Ploscoș",
+"important": false
+},
+{
+"name": "PM Ram. Ploiești Triaj",
+"important": false
+},
+{
+"name": "Poarta",
+"important": false
+},
+{
+"name": "Poarta Albă hc",
+"important": false
+},
+{
+"name": "Podari",
+"important": false
+},
+{
+"name": "Podereia Feldrului h.",
+"important": false
+},
+{
+"name": "Podoleni",
+"important": false
+},
+{
+"name": "Podu Mureș Hm",
+"important": false
+},
+{
+"name": "Podu Rizii hc",
+"important": false
+},
+{
+"name": "Podu Ulmi h",
+"important": false
+},
+{
+"name": "Podul Pitarului PO",
+"important": false
+},
+{
+"name": "Poiana Ampoiului hc",
+"important": false
+},
+{
+"name": "Poiana Florilor h",
+"important": false
+},
+{
+"name": "Poiana Ilvei",
+"important": false
+},
+{
+"name": "Poiana Slănic",
+"important": false
+},
+{
+"name": "Poieni",
+"important": false
+},
+{
+"name": "Poienița hc",
+"important": false
+},
+{
+"name": "Pojogeni Hm",
+"important": false
+},
+{
+"name": "Pojorâta",
+"important": false
+},
+{
+"name": "Ponor hc",
+"important": false
+},
+{
+"name": "Poptelec hc",
+"important": false
+},
+{
+"name": "Portărești",
+"important": false
+},
+{
+"name": "Porți hc",
+"important": false
+},
+{
+"name": "Porumbacu",
+"important": false
+},
+{
+"name": "Porumbenii Mari hc",
+"important": false
+},
+{
+"name": "Porumbenii Mici hc",
+"important": false
+},
+{
+"name": "Porumbești hc",
+"important": false
+},
+{
+"name": "Posada hc",
+"important": false
+},
+{
+"name": "Potângeni hc",
+"important": false
+},
+{
+"name": "Potcoava",
+"important": false
+},
+{
+"name": "Prahova",
+"important": false
+},
+{
+"name": "Prăjani hc",
+"important": false
+},
+{
+"name": "Preasna Hm",
+"important": false
+},
+{
+"name": "Prejmer",
+"important": false
+},
+{
+"name": "Pricaz h",
+"important": false
+},
+{
+"name": "Prisaca Dornei",
+"important": false
+},
+{
+"name": "Prisaca hc",
+"important": false
+},
+{
+"name": "Probota hc",
+"important": false
+},
+{
+"name": "Prundu Bârgăului hc",
+"important": false
+},
+{
+"name": "Prunișor",
+"important": false
+},
+{
+"name": "Pucioasa",
+"important": false
+},
+{
+"name": "Pufești",
+"important": false
+},
+{
+"name": "Pui",
+"important": false
+},
+{
+"name": "Putna",
+"important": false
+},
+{
+"name": "Putna Centru h",
+"important": false
+},
+{
+"name": "Putna Seacă",
+"important": false
+},
+{
+"name": "Putna Troiță h",
+"important": false
+},
+{
+"name": "Racova Hm",
+"important": false
+},
+{
+"name": "Racovița",
+"important": false
+},
+{
+"name": "Racu hc",
+"important": false
+},
+{
+"name": "Radomirești",
+"important": false
+},
+{
+"name": "Radomiru hc",
+"important": false
+},
+{
+"name": "Rafaila Hm",
+"important": false
+},
+{
+"name": "Ram. M.K.P. Aj. M.",
+"important": false
+},
+{
+"name": "Ramificația Borcea",
+"important": false
+},
+{
+"name": "Ramificația CAM h",
+"important": false
+},
+{
+"name": "Ramura Botiz h",
+"important": false
+},
+{
+"name": "Ramura Golești",
+"important": false
+},
+{
+"name": "Rateș Munteni hc",
+"important": false
+},
+{
+"name": "Rateșu Cuzei hc",
+"important": false
+},
+{
+"name": "Răcari",
+"important": false
+},
+{
+"name": "Răcăciuni",
+"important": false
+},
+{
+"name": "Răchita Hm",
+"important": false
+},
+{
+"name": "Rădaia h",
+"important": false
+},
+{
+"name": "Rădăuți Gara Mică h",
+"important": false
+},
+{
+"name": "Rădești hc",
+"important": false
+},
+{
+"name": "Rădoiești Hm",
+"important": false
+},
+{
+"name": "Rădulești Hm",
+"important": false
+},
+{
+"name": "Răhău hc",
+"important": false
+},
+{
+"name": "Răpsig Hm",
+"important": false
+},
+{
+"name": "Răscruci hc",
+"important": false
+},
+{
+"name": "Răstoaca",
+"important": false
+},
+{
+"name": "Răstoci",
+"important": false
+},
+{
+"name": "Răstolița",
+"important": false
+},
+{
+"name": "Răsuceni h",
+"important": false
+},
+{
+"name": "Răuseni hc",
+"important": false
+},
+{
+"name": "Răzvad",
+"important": false
+},
+{
+"name": "Râfov hc",
+"important": false
+},
+{
+"name": "Râmnicu Vâlcea Nord h",
+"important": false
+},
+{
+"name": "Râpa de Jos Hm",
+"important": false
+},
+{
+"name": "Râșnov",
+"important": false
+},
+{
+"name": "Râșnov hc",
+"important": false
+},
+{
+"name": "Râu Vadului",
+"important": false
+},
+{
+"name": "Râureni hc",
+"important": false
+},
+{
+"name": "Rebricea Hm",
+"important": false
+},
+{
+"name": "Rebrișoara",
+"important": false
+},
+{
+"name": "Recea Hm",
+"important": false
+},
+{
+"name": "Recolta hc",
+"important": false
+},
+{
+"name": "Rediu",
+"important": false
+},
+{
+"name": "Remetea Mare",
+"important": false
+},
+{
+"name": "Remetea Mică",
+"important": false
+},
+{
+"name": "Remiza T. Socola h",
+"important": false
+},
+{
+"name": "Resighea h",
+"important": false
+},
+{
+"name": "Reteag",
+"important": false
+},
+{
+"name": "Reteag hc",
+"important": false
+},
+{
+"name": "Ribița hc",
+"important": false
+},
+{
+"name": "Robănești Hm",
+"important": false
+},
+{
+"name": "Robești Hm",
+"important": false
+},
+{
+"name": "Rogojelu",
+"important": false
+},
+{
+"name": "Romanița hc",
+"important": false
+},
+{
+"name": "Romlux hc",
+"important": false
+},
+{
+"name": "Romula",
+"important": false
+},
+{
+"name": "Romuli Hm",
+"important": false
+},
+{
+"name": "Ronaț Triaj Cabina 1",
+"important": false
+},
+{
+"name": "Ronaț Triaj Gr. D",
+"important": false
+},
+{
+"name": "Ronaț Triaj h",
+"important": false
+},
+{
+"name": "Roșcani hc",
+"important": false
+},
+{
+"name": "Roșia Jiu h",
+"important": false
+},
+{
+"name": "Roșiești",
+"important": false
+},
+{
+"name": "Roșiori Bihor Hm",
+"important": false
+},
+{
+"name": "Roșiori Est",
+"important": false
+},
+{
+"name": "Roșu Hm",
+"important": false
+},
+{
+"name": "Rotbav hc",
+"important": false
+},
+{
+"name": "Rovinari Sud h",
+"important": false
+},
+{
+"name": "Rudna H",
+"important": false
+},
+{
+"name": "Ruginoasa",
+"important": false
+},
+{
+"name": "Rus hc",
+"important": false
+},
+{
+"name": "Rusu Bârgăului hc",
+"important": false
+},
+{
+"name": "Rușavățu hc",
+"important": false
+},
+{
+"name": "Ruși hc",
+"important": false
+},
+{
+"name": "Rușii Munți hc",
+"important": false
+},
+{
+"name": "Rușor hc",
+"important": false
+},
+{
+"name": "Sacoșu Mic",
+"important": false
+},
+{
+"name": "Sacu hc",
+"important": false
+},
+{
+"name": "Sadova",
+"important": false
+},
+{
+"name": "Sagna",
+"important": false
+},
+{
+"name": "Saligny",
+"important": false
+},
+{
+"name": "Sanislău",
+"important": false
+},
+{
+"name": "Santău Hm",
+"important": false
+},
+{
+"name": "Saravale H",
+"important": false
+},
+{
+"name": "Saschiz h",
+"important": false
+},
+{
+"name": "Sascut",
+"important": false
+},
+{
+"name": "Satu Mare Sud",
+"important": false
+},
+{
+"name": "Satu Nou Nord",
+"important": false
+},
+{
+"name": "Satulung pe Someș",
+"important": false
+},
+{
+"name": "Săbăoani",
+"important": false
+},
+{
+"name": "Săbăreni",
+"important": false
+},
+{
+"name": "Săbișa hc",
+"important": false
+},
+{
+"name": "Săbolciu hc",
+"important": false
+},
+{
+"name": "Săcădat Hm",
+"important": false
+},
+{
+"name": "Săcălaz",
+"important": false
+},
+{
+"name": "Săcășeni hc",
+"important": false
+},
+{
+"name": "Săcel",
+"important": false
+},
+{
+"name": "Săcelu Sibiului hc",
+"important": false
+},
+{
+"name": "Săcuieni hc",
+"important": false
+},
+{
+"name": "Săcuieni Roman",
+"important": false
+},
+{
+"name": "Săcuienii Noi h",
+"important": false
+},
+{
+"name": "Săhăteni",
+"important": false
+},
+{
+"name": "Sălcuța Hm",
+"important": false
+},
+{
+"name": "Săldăbagiu hc",
+"important": false
+},
+{
+"name": "Sărata Colun hc",
+"important": false
+},
+{
+"name": "Sărata hc",
+"important": false
+},
+{
+"name": "Sărățeni Ialomița h",
+"important": false
+},
+{
+"name": "Sărățuica",
+"important": false
+},
+{
+"name": "Sărdănești h",
+"important": false
+},
+{
+"name": "Sărmaș H",
+"important": false
+},
+{
+"name": "Sărmaș Runc hc",
+"important": false
+},
+{
+"name": "Sărmășel Gaz Metan hc",
+"important": false
+},
+{
+"name": "Sărmășel H",
+"important": false
+},
+{
+"name": "Sărulești",
+"important": false
+},
+{
+"name": "Sătmarel Hm",
+"important": false
+},
+{
+"name": "Săvârșin",
+"important": false
+},
+{
+"name": "Săvinești hc",
+"important": false
+},
+{
+"name": "Sânandrei",
+"important": false
+},
+{
+"name": "Sâncel hc",
+"important": false
+},
+{
+"name": "Sâncrăieni",
+"important": false
+},
+{
+"name": "Sândominic",
+"important": false
+},
+{
+"name": "Sângeorgiu Nou H",
+"important": false
+},
+{
+"name": "Sânger Tăureni H",
+"important": false
+},
+{
+"name": "Sânmihai hc",
+"important": false
+},
+{
+"name": "Sânmihaiu de Câmpie H",
+"important": false
+},
+{
+"name": "Sânnicolau Mare",
+"important": false
+},
+{
+"name": "Sânnicolau Nord",
+"important": false
+},
+{
+"name": "Sânpaul hc",
+"important": false
+},
+{
+"name": "Sânpetru German H",
+"important": false
+},
+{
+"name": "Sânpetru H",
+"important": false
+},
+{
+"name": "Sânsimion",
+"important": false
+},
+{
+"name": "Sântamaria hc",
+"important": false
+},
+{
+"name": "Sântimbru",
+"important": false
+},
+{
+"name": "Sântimbru Ciuc hc",
+"important": false
+},
+{
+"name": "Sântimbru hc",
+"important": false
+},
+{
+"name": "Sântoma h",
+"important": false
+},
+{
+"name": "Sânzieni H",
+"important": false
+},
+{
+"name": "Sârca",
+"important": false
+},
+{
+"name": "Scăieni",
+"important": false
+},
+{
+"name": "Scărlătești hc",
+"important": false
+},
+{
+"name": "Scânteia",
+"important": false
+},
+{
+"name": "Scârlența hc",
+"important": false
+},
+{
+"name": "Schitu Golești",
+"important": false
+},
+{
+"name": "Scoarța h",
+"important": false
+},
+{
+"name": "Scoreiu hc",
+"important": false
+},
+{
+"name": "Scroviștea hc",
+"important": false
+},
+{
+"name": "Sebeș Glod hc",
+"important": false
+},
+{
+"name": "Sebeș Olt hc",
+"important": false
+},
+{
+"name": "Secusigiu",
+"important": false
+},
+{
+"name": "Segarcea",
+"important": false
+},
+{
+"name": "Seleuș hc",
+"important": false
+},
+{
+"name": "Semenic Hm",
+"important": false
+},
+{
+"name": "Seuca h",
+"important": false
+},
+{
+"name": "Sfântu hc",
+"important": false
+},
+{
+"name": "Sfântu Mina",
+"important": false
+},
+{
+"name": "Sfântu Nicolae hc",
+"important": false
+},
+{
+"name": "Sibiel hc",
+"important": false
+},
+{
+"name": "Sibiu Gr. Șelimbăr Hm",
+"important": false
+},
+{
+"name": "Sibiu hc",
+"important": false
+},
+{
+"name": "Sibiu Triaj",
+"important": false
+},
+{
+"name": "Sihlea",
+"important": false
+},
+{
+"name": "Silhoasa Hm",
+"important": false
+},
+{
+"name": "Siliștea Crucii hc",
+"important": false
+},
+{
+"name": "Simbrea",
+"important": false
+},
+{
+"name": "Simeria Triaj",
+"important": false
+},
+{
+"name": "Simeria Veche hc",
+"important": false
+},
+{
+"name": "Simion hc",
+"important": false
+},
+{
+"name": "Sinaia Sud hc",
+"important": false
+},
+{
+"name": "Sinești Hm",
+"important": false
+},
+{
+"name": "Sinia",
+"important": false
+},
+{
+"name": "Sintești hc",
+"important": false
+},
+{
+"name": "Siretu Bacău hc",
+"important": false
+},
+{
+"name": "Slatina Timiș",
+"important": false
+},
+{
+"name": "Slănic",
+"important": false
+},
+{
+"name": "Slătioara",
+"important": false
+},
+{
+"name": "Slăvitești hc",
+"important": false
+},
+{
+"name": "Slobozia Sud",
+"important": false
+},
+{
+"name": "Socola",
+"important": false
+},
+{
+"name": "Someș Odorhei",
+"important": false
+},
+{
+"name": "Spicu",
+"important": false
+},
+{
+"name": "Spineni Hm",
+"important": false
+},
+{
+"name": "Spinoasa Hm",
+"important": false
+},
+{
+"name": "Stamora Germană",
+"important": false
+},
+{
+"name": "Stana Hm",
+"important": false
+},
+{
+"name": "Stănești",
+"important": false
+},
+{
+"name": "Stănița hc",
+"important": false
+},
+{
+"name": "Stâlpeni",
+"important": false
+},
+{
+"name": "Stâna de Vale hc",
+"important": false
+},
+{
+"name": "Stânceni",
+"important": false
+},
+{
+"name": "Stânceni hc",
+"important": false
+},
+{
+"name": "Stânceni Neagra hc",
+"important": false
+},
+{
+"name": "Stejaru hc",
+"important": false
+},
+{
+"name": "Stoenești",
+"important": false
+},
+{
+"name": "Stoicani hc",
+"important": false
+},
+{
+"name": "Stolniceni hc",
+"important": false
+},
+{
+"name": "Stolnici",
+"important": false
+},
+{
+"name": "Strâmba h",
+"important": false
+},
+{
+"name": "Strâmbuța Hm",
+"important": false
+},
+{
+"name": "Strehaia",
+"important": false
+},
+{
+"name": "Strejești",
+"important": false
+},
+{
+"name": "Stroiești",
+"important": false
+},
+{
+"name": "Studina hc",
+"important": false
+},
+{
+"name": "Studinița h",
+"important": false
+},
+{
+"name": "Stupini Hm",
+"important": false
+},
+{
+"name": "Subcetate Mureș",
+"important": false
+},
+{
+"name": "Suceag hc",
+"important": false
+},
+{
+"name": "Suceava Nord",
+"important": false
+},
+{
+"name": "Suceava Vest",
+"important": false
+},
+{
+"name": "Suhuleț hc",
+"important": false
+},
+{
+"name": "Suplacu de Barcău",
+"important": false
+},
+{
+"name": "Supur",
+"important": false
+},
+{
+"name": "Supur hc",
+"important": false
+},
+{
+"name": "Surduc Sălaj",
+"important": false
+},
+{
+"name": "Susani Bega hc",
+"important": false
+},
+{
+"name": "Suseni Hm",
+"important": false
+},
+{
+"name": "Susenii Bârgăului Hm",
+"important": false
+},
+{
+"name": "Șag Hm",
+"important": false
+},
+{
+"name": "Șandra Hm",
+"important": false
+},
+{
+"name": "Șantier Naval h",
+"important": false
+},
+{
+"name": "Șard Ighiu Hm",
+"important": false
+},
+{
+"name": "Șărmășag",
+"important": false
+},
+{
+"name": "Șărmășag hc",
+"important": false
+},
+{
+"name": "Șeica Mare",
+"important": false
+},
+{
+"name": "Șeica Mare hc",
+"important": false
+},
+{
+"name": "Șeica Mică",
+"important": false
+},
+{
+"name": "Șeitin H",
+"important": false
+},
+{
+"name": "Șemlac",
+"important": false
+},
+{
+"name": "Șendreni",
+"important": false
+},
+{
+"name": "Șerbănești hc",
+"important": false
+},
+{
+"name": "Șerbești Bacău hc",
+"important": false
+},
+{
+"name": "Șerbeștii Vechi hc",
+"important": false
+},
+{
+"name": "Șercaia",
+"important": false
+},
+{
+"name": "Șercaia hc",
+"important": false
+},
+{
+"name": "Șețu hc",
+"important": false
+},
+{
+"name": "Șibot",
+"important": false
+},
+{
+"name": "Șieu",
+"important": false
+},
+{
+"name": "Șieut hc",
+"important": false
+},
+{
+"name": "Șilindru",
+"important": false
+},
+{
+"name": "Șimand",
+"important": false
+},
+{
+"name": "Șimleu Silvaniei",
+"important": false
+},
+{
+"name": "Șintereag",
+"important": false
+},
+{
+"name": "Șiria",
+"important": false
+},
+{
+"name": "Șișcani h",
+"important": false
+},
+{
+"name": "Șivița hc",
+"important": false
+},
+{
+"name": "Șofronea",
+"important": false
+},
+{
+"name": "Șoimuș hc",
+"important": false
+},
+{
+"name": "Șoldana",
+"important": false
+},
+{
+"name": "Șoldanu h",
+"important": false
+},
+{
+"name": "Șona Hm",
+"important": false
+},
+{
+"name": "Șopârlița hc",
+"important": false
+},
+{
+"name": "Ștefan cel Mare hc",
+"important": false
+},
+{
+"name": "Ștefan Vodă",
+"important": false
+},
+{
+"name": "Șugău h",
+"important": false
+},
+{
+"name": "Șuștra hc",
+"important": false
+},
+{
+"name": "Tabanu hc",
+"important": false
+},
+{
+"name": "Tapia Hm",
+"important": false
+},
+{
+"name": "Tarcău",
+"important": false
+},
+{
+"name": "Tarcău Neamț Hm",
+"important": false
+},
+{
+"name": "Tăbărăști hc",
+"important": false
+},
+{
+"name": "Tăbărăști Sud hc",
+"important": false
+},
+{
+"name": "Tălăgiu H",
+"important": false
+},
+{
+"name": "Tălășmani hc",
+"important": false
+},
+{
+"name": "Tămand h",
+"important": false
+},
+{
+"name": "Tămașda",
+"important": false
+},
+{
+"name": "Tămăseu h",
+"important": false
+},
+{
+"name": "Tărtăria hc",
+"important": false
+},
+{
+"name": "Tătărani h",
+"important": false
+},
+{
+"name": "Tăureni hc",
+"important": false
+},
+{
+"name": "Tăutu Ampoiului hc",
+"important": false
+},
+{
+"name": "Tâgșor h",
+"important": false
+},
+{
+"name": "Tâmna",
+"important": false
+},
+{
+"name": "Tânganu hc",
+"important": false
+},
+{
+"name": "Târgoviște Nord",
+"important": false
+},
+{
+"name": "Târgșoru Nou",
+"important": false
+},
+{
+"name": "Târgu Bujor",
+"important": false
+},
+{
+"name": "Târgu Mureș Nord",
+"important": false
+},
+{
+"name": "Târgu Mureș Sud",
+"important": false
+},
+{
+"name": "Târgu Ocna",
+"important": false
+},
+{
+"name": "Târgu Secuiesc",
+"important": false
+},
+{
+"name": "Târgușor Bihor Hm",
+"important": false
+},
+{
+"name": "Târgușor Dobrogea",
+"important": false
+},
+{
+"name": "Târnava h",
+"important": false
+},
+{
+"name": "Târnavele",
+"important": false
+},
+{
+"name": "Târnăveni",
+"important": false
+},
+{
+"name": "Târnăveni Vest",
+"important": false
+},
+{
+"name": "Târnova Zarand",
+"important": false
+},
+{
+"name": "Teiș Hm",
+"important": false
+},
+{
+"name": "Teișani",
+"important": false
+},
+{
+"name": "Telciu Hm",
+"important": false
+},
+{
+"name": "Telechiu Hm",
+"important": false
+},
+{
+"name": "Teliu hc",
+"important": false
+},
+{
+"name": "Teregova",
+"important": false
+},
+{
+"name": "Termo Turceni h",
+"important": false
+},
+{
+"name": "Tibiscu h",
+"important": false
+},
+{
+"name": "Tileagd",
+"important": false
+},
+{
+"name": "Tilișca Hm",
+"important": false
+},
+{
+"name": "Timișeni",
+"important": false
+},
+{
+"name": "Timișești",
+"important": false
+},
+{
+"name": "Timișoara C.E.T.",
+"important": false
+},
+{
+"name": "Timișoara Est",
+"important": false
+},
+{
+"name": "Timișoara Sud",
+"important": false
+},
+{
+"name": "Timișoara Vest",
+"important": false
+},
+{
+"name": "Timișu de Jos hc",
+"important": false
+},
+{
+"name": "Timișu de Sus Hm",
+"important": false
+},
+{
+"name": "Tiream",
+"important": false
+},
+{
+"name": "Tisa h",
+"important": false
+},
+{
+"name": "Titan Sud",
+"important": false
+},
+{
+"name": "Todireni",
+"important": false
+},
+{
+"name": "Todirești Hm",
+"important": false
+},
+{
+"name": "Tohanu Vechi Hm",
+"important": false
+},
+{
+"name": "Tomești",
+"important": false
+},
+{
+"name": "Tomnaticu Hcv",
+"important": false
+},
+{
+"name": "Tomșani hc",
+"important": false
+},
+{
+"name": "Topile hc",
+"important": false
+},
+{
+"name": "Topleț",
+"important": false
+},
+{
+"name": "Topolovăț",
+"important": false
+},
+{
+"name": "Toporaș hc",
+"important": false
+},
+{
+"name": "Toporu",
+"important": false
+},
+{
+"name": "Traian Sat",
+"important": false
+},
+{
+"name": "Traian Vuia Hm",
+"important": false
+},
+{
+"name": "Trainica hc",
+"important": false
+},
+{
+"name": "Trestieni hc",
+"important": false
+},
+{
+"name": "Trifești hc",
+"important": false
+},
+{
+"name": "Trotuș Hm",
+"important": false
+},
+{
+"name": "Trușești",
+"important": false
+},
+{
+"name": "Tudor Vladimirescu hc",
+"important": false
+},
+{
+"name": "Tulcea Mărfuri",
+"important": false
+},
+{
+"name": "Tulucești",
+"important": false
+},
+{
+"name": "Tunel Hm",
+"important": false
+},
+{
+"name": "Turburea Hm",
+"important": false
+},
+{
+"name": "Turdaș",
+"important": false
+},
+{
+"name": "Turnișor",
+"important": false
+},
+{
+"name": "Turnu Roșu",
+"important": false
+},
+{
+"name": "Tușnad Sat",
+"important": false
+},
+{
+"name": "Tutova",
+"important": false
+},
+{
+"name": "Tuzla hc",
+"important": false
+},
+{
+"name": "Țagu H",
+"important": false
+},
+{
+"name": "Țagu Sat hc",
+"important": false
+},
+{
+"name": "Țărțăl hc",
+"important": false
+},
+{
+"name": "Țânțăreni",
+"important": false
+},
+{
+"name": "Țebea hc",
+"important": false
+},
+{
+"name": "Țepeș Vodă Hm",
+"important": false
+},
+{
+"name": "Țețchea hc",
+"important": false
+},
+{
+"name": "Țibeni hc",
+"important": false
+},
+{
+"name": "Țicău hc",
+"important": false
+},
+{
+"name": "Țigău h",
+"important": false
+},
+{
+"name": "Țufalău",
+"important": false
+},
+{
+"name": "Ucea",
+"important": false
+},
+{
+"name": "Uilacu Șimleului hc",
+"important": false
+},
+{
+"name": "Uliuc hc",
+"important": false
+},
+{
+"name": "Ulmeni",
+"important": false
+},
+{
+"name": "Umbrărești Hm",
+"important": false
+},
+{
+"name": "Umbrărești Sat",
+"important": false
+},
+{
+"name": "Ungheni Prut Hm",
+"important": false
+},
+{
+"name": "Ungureni",
+"important": false
+},
+{
+"name": "Unguriu hc",
+"important": false
+},
+{
+"name": "Unirea",
+"important": false
+},
+{
+"name": "Urechești",
+"important": false
+},
+{
+"name": "Urleasca",
+"important": false
+},
+{
+"name": "Urseni hc",
+"important": false
+},
+{
+"name": "Urzica Mare h",
+"important": false
+},
+{
+"name": "Utușoiu h",
+"important": false
+},
+{
+"name": "Utvin hc",
+"important": false
+},
+{
+"name": "Utviniș hc",
+"important": false
+},
+{
+"name": "Utvinișu Nou Hm",
+"important": false
+},
+{
+"name": "Vadu Crișului",
+"important": false
+},
+{
+"name": "Vadu Crișului hc",
+"important": false
+},
+{
+"name": "Vadu Lat",
+"important": false
+},
+{
+"name": "Vadu Roșu h",
+"important": false
+},
+{
+"name": "Vaduri h",
+"important": false
+},
+{
+"name": "Valea Albă Hm",
+"important": false
+},
+{
+"name": "Valea Călugărească",
+"important": false
+},
+{
+"name": "Valea Cernei",
+"important": false
+},
+{
+"name": "Valea Drăganului hc",
+"important": false
+},
+{
+"name": "Valea Florilor",
+"important": false
+},
+{
+"name": "Valea Fratelui h",
+"important": false
+},
+{
+"name": "Valea Homorod h",
+"important": false
+},
+{
+"name": "Valea Largă Hm",
+"important": false
+},
+{
+"name": "Valea Lungă",
+"important": false
+},
+{
+"name": "Valea Mărului Hm",
+"important": false
+},
+{
+"name": "Valea Mureșului hc",
+"important": false
+},
+{
+"name": "Valea Păltinișului hc",
+"important": false
+},
+{
+"name": "Valea Putnei",
+"important": false
+},
+{
+"name": "Valea Roșie Hm",
+"important": false
+},
+{
+"name": "Valea Seaca h",
+"important": false
+},
+{
+"name": "Valea Seacă",
+"important": false
+},
+{
+"name": "Valea Sibiciului h",
+"important": false
+},
+{
+"name": "Valea Strâmbă hc",
+"important": false
+},
+{
+"name": "Valea Teliu h",
+"important": false
+},
+{
+"name": "Valea Timișului",
+"important": false
+},
+{
+"name": "Valea Uzului",
+"important": false
+},
+{
+"name": "Valea Viilor Hm",
+"important": false
+},
+{
+"name": "Valea Vișeului",
+"important": false
+},
+{
+"name": "Valea Voievozilor hc",
+"important": false
+},
+{
+"name": "Valeadeni hc",
+"important": false
+},
+{
+"name": "Valu lui Traian",
+"important": false
+},
+{
+"name": "Vameș",
+"important": false
+},
+{
+"name": "Var hc",
+"important": false
+},
+{
+"name": "Variaș h",
+"important": false
+},
+{
+"name": "Vasilați hc",
+"important": false
+},
+{
+"name": "Vasile Alecsandri hc",
+"important": false
+},
+{
+"name": "Vasiova",
+"important": false
+},
+{
+"name": "Vatra Dornei",
+"important": false
+},
+{
+"name": "Vața",
+"important": false
+},
+{
+"name": "Văcărești",
+"important": false
+},
+{
+"name": "Vădeni",
+"important": false
+},
+{
+"name": "Vălcani",
+"important": false
+},
+{
+"name": "Văleni Meteș hc",
+"important": false
+},
+{
+"name": "Văleni Nord",
+"important": false
+},
+{
+"name": "Vălenii de Munte",
+"important": false
+},
+{
+"name": "Vălișoara Hm",
+"important": false
+},
+{
+"name": "Văratec",
+"important": false
+},
+{
+"name": "Vărădia",
+"important": false
+},
+{
+"name": "Vărădia PO",
+"important": false
+},
+{
+"name": "Vărbilău hc",
+"important": false
+},
+{
+"name": "Vânători",
+"important": false
+},
+{
+"name": "Vârciorova Hm",
+"important": false
+},
+{
+"name": "Vârfurile",
+"important": false
+},
+{
+"name": "Vârteju",
+"important": false
+},
+{
+"name": "Vârtoapele hc",
+"important": false
+},
+{
+"name": "Vârț h",
+"important": false
+},
+{
+"name": "Vermeș hc",
+"important": false
+},
+{
+"name": "Vernești",
+"important": false
+},
+{
+"name": "Veșeud h",
+"important": false
+},
+{
+"name": "Veștem hc",
+"important": false
+},
+{
+"name": "Vețel PO",
+"important": false
+},
+{
+"name": "Viaductu Cârcea hc",
+"important": false
+},
+{
+"name": "Vicov Motel",
+"important": false
+},
+{
+"name": "Vicovu de Sus hc",
+"important": false
+},
+{
+"name": "Vidra",
+"important": false
+},
+{
+"name": "Vidrasău hc",
+"important": false
+},
+{
+"name": "Viile Giarmata hc",
+"important": false
+},
+{
+"name": "Viișoara h",
+"important": false
+},
+{
+"name": "Viișoara hc",
+"important": false
+},
+{
+"name": "Vinga",
+"important": false
+},
+{
+"name": "Viperești",
+"important": false
+},
+{
+"name": "Vișeu Bistra hc",
+"important": false
+},
+{
+"name": "Vișina",
+"important": false
+},
+{
+"name": "Vișina Veche hc",
+"important": false
+},
+{
+"name": "Viștea hc",
+"important": false
+},
+{
+"name": "Vizireni hc",
+"important": false
+},
+{
+"name": "Vlad Țepeș hc",
+"important": false
+},
+{
+"name": "Vlașca",
+"important": false
+},
+{
+"name": "Vlădeni",
+"important": false
+},
+{
+"name": "Vlădeni Ardeal",
+"important": false
+},
+{
+"name": "Vlădești hc",
+"important": false
+},
+{
+"name": "Vlăduleni",
+"important": false
+},
+{
+"name": "Vlăduleni Gorj Hm",
+"important": false
+},
+{
+"name": "Voetin",
+"important": false
+},
+{
+"name": "Voila",
+"important": false
+},
+{
+"name": "Voiteni",
+"important": false
+},
+{
+"name": "Vorniceni",
+"important": false
+},
+{
+"name": "Voșlăbeni",
+"important": false
+},
+{
+"name": "Vrabia hc",
+"important": false
+},
+{
+"name": "Vulcana Pandele",
+"important": false
+},
+{
+"name": "Vulpășești",
+"important": false
+},
+{
+"name": "Zagna Vădeni hc",
+"important": false
+},
+{
+"name": "Zalhanaua",
+"important": false
+},
+{
+"name": "Zam",
+"important": false
+},
+{
+"name": "Zau de Câmpie H",
+"important": false
+},
+{
+"name": "Zăbala h",
+"important": false
+},
+{
+"name": "Zădăreni H",
+"important": false
+},
+{
+"name": "Zăgujeni",
+"important": false
+},
+{
+"name": "Zănești Neamț hc",
+"important": false
+},
+{
+"name": "Zănoaga",
+"important": false
+},
+{
+"name": "Zărnești",
+"important": false
+},
+{
+"name": "Zăvestreni Hm",
+"important": false
+},
+{
+"name": "Zăvideni",
+"important": false
+},
+{
+"name": "Zebil",
+"important": false
+},
+{
+"name": "Zerind",
+"important": false
+},
+{
+"name": "Zigoneni h",
+"important": false
+},
+{
+"name": "Zimandu Nou hc",
+"important": false
+},
+{
+"name": "Zlatna h",
+"important": false
+},
+{
+"name": "Zlatna H.",
+"important": false
+},
+{
+"name": "Zlatna Tehnică",
+"important": false
+},
+{
+"name": "Zlătărei",
+"important": false
+},
+{
+"name": "Zlătunoaia",
+"important": false
+},
+{
+"name": "Zoița Hm",
+"important": false
+},
+{
+"name": "Zorile h",
+"important": false
+},
+{
+"name": "Zorleni",
+"important": false
+}
+]

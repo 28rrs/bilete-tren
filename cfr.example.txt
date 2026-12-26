@@ -1,0 +1,7 @@
+# Exemplu fisier cfr.txt — redenumeste in cfr.txt si completeaza datele reale (nu urca cfr.txt pe GitHub!)
+# Eu | nume=Popescu | prenume=Ion | default=1
+1234567
+5080515123456
+# Coleg | nume=Ionescu | prenume=Maria
+7654321
+6090320123456
